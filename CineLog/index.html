@@ -1,0 +1,747 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="CineLog — Nhật ký lưu trữ và đánh giá phim cá nhân">
+    <title>CineLog | Nhật ký & Đánh giá Phim</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="topnav">
+        <div class="container nav-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-badge">🎬</span>
+                <span>Cine<b>Log</b></span>
+            </a>
+            <nav class="nav-menu" aria-label="Điều hướng chính">
+                <a href="#overview">Tổng quan</a>
+                <a href="#catalog">Kho phim</a>
+                <a href="#table-view">Bảng điểm</a>
+                <a href="#add-review">Ghi review</a>
+            </nav>
+            <a class="btn btn-primary btn-sm" href="#add-review">+ Viết đánh giá</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" id="overview">
+            <div class="hero-content">
+                <span class="eyebrow">PERSONAL CINEMA JOURNAL · 2026</span>
+                <h1>Lưu giữ từng thước phim,<br><em>trọn vẹn mọi cảm xúc.</em></h1>
+                <p>Không gian cá nhân để ghi chép lại điểm số, câu thoại tâm đắc và cảm nhận chân thực sau mỗi bộ phim bạn đã thưởng thức.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#catalog">Khám phá 10 bài review</a>
+                    <a class="btn btn-ghost" href="#add-review">Ghi nhận phim mới ↗</a>
+                </div>
+            </div>
+            <div class="bento-stats" aria-label="Thống kê điện ảnh">
+                <div class="bento-card highlight">
+                    <span>Tổng phim đã xem</span>
+                    <strong>10</strong>
+                    <small>4 thể loại điện ảnh</small>
+                </div>
+                <div class="bento-card">
+                    <span>Điểm trung bình</span>
+                    <strong>9.41</strong>
+                    <small>Thang điểm 10</small>
+                </div>
+                <div class="bento-card">
+                    <span>Thể loại yêu thích</span>
+                    <strong>Sci-Fi</strong>
+                    <small>3 tác phẩm nổi bật</small>
+                </div>
+                <div class="bento-card">
+                    <span>Chế độ lưu trữ</span>
+                    <strong>Offline</strong>
+                    <small>HTML5 &amp; CSS3 thuần</small>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="catalog" aria-labelledby="catalog-heading">
+            <input class="filter-radio" type="radio" name="movie-genre" id="genre-all" checked>
+            <input class="filter-radio" type="radio" name="movie-genre" id="genre-scifi">
+            <input class="filter-radio" type="radio" name="movie-genre" id="genre-drama">
+            <input class="filter-radio" type="radio" name="movie-genre" id="genre-action">
+            <input class="filter-radio" type="radio" name="movie-genre" id="genre-animation">
+
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">DANH SÁCH ĐÁNH GIÁ</span>
+                    <h2 id="catalog-heading">Bộ sưu tập phim đã xem</h2>
+                    <p>Chọn thể loại để lọc nhanh hoặc nhấn vào poster để xem trọn vẹn bài review.</p>
+                </div>
+                <div class="filter-tabs" role="group" aria-label="Lọc theo thể loại phim">
+                    <label for="genre-all">Tất cả (10)</label>
+                    <label for="genre-scifi">Sci-Fi</label>
+                    <label for="genre-drama">Drama</label>
+                    <label for="genre-action">Action</label>
+                    <label for="genre-animation">Animation</label>
+                </div>
+            </div>
+
+            <div class="movie-grid">
+                <article class="movie-card" data-genre="scifi">
+                    <a class="poster-link" href="#modal-inception" aria-label="Xem review chi tiết phim Inception">
+                        <img src="assets/posters/inception.jpg" alt="Poster phim Inception" loading="lazy">
+                        <span class="score-badge">★ 9.5</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-scifi">Sci-Fi</span>
+                            <span class="year-text">2010 · MV-01</span>
+                        </div>
+                        <h3><a href="#modal-inception">Inception</a></h3>
+                        <p class="director">Đạo diễn: Christopher Nolan</p>
+                        <p class="excerpt">Cấu trúc giấc mơ lồng giấc mơ cực kỳ chặt chẽ, càng xem lại càng thấy nhiều chi tiết cài cắm tinh tế từ phần âm nhạc của Hans Zimmer đến cái kết con quay lửng lơ đầy ám ảnh.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-10-12">Xem ngày 2026-10-12</time>
+                            <a class="detail-btn" href="#modal-inception">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="drama">
+                    <a class="poster-link" href="#modal-parasite" aria-label="Xem review chi tiết phim Parasite (Ký Sinh Trùng)">
+                        <img src="assets/posters/parasite.jpg" alt="Poster phim Parasite (Ký Sinh Trùng)" loading="lazy">
+                        <span class="score-badge">★ 9.8</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-drama">Drama</span>
+                            <span class="year-text">2019 · MV-02</span>
+                        </div>
+                        <h3><a href="#modal-parasite">Parasite (Ký Sinh Trùng)</a></h3>
+                        <p class="director">Đạo diễn: Bong Joon-ho</p>
+                        <p class="excerpt">Nhịp phim chuyển từ hài hước châm biếm sang kịch tính nghẹt thở quá mượt mà. Từng khung hình phân tầng không gian trên - dưới khắc họa khoảng cách giàu nghèo sắc lẹm.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-10-18">Xem ngày 2026-10-18</time>
+                            <a class="detail-btn" href="#modal-parasite">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="animation">
+                    <a class="poster-link" href="#modal-spirited-away" aria-label="Xem review chi tiết phim Spirited Away">
+                        <img src="assets/posters/spirited-away.jpg" alt="Poster phim Spirited Away" loading="lazy">
+                        <span class="score-badge">★ 9.6</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-animation">Animation</span>
+                            <span class="year-text">2001 · MV-03</span>
+                        </div>
+                        <h3><a href="#modal-spirited-away">Spirited Away</a></h3>
+                        <p class="director">Đạo diễn: Hayao Miyazaki</p>
+                        <p class="excerpt">Thế giới linh hồn vừa kỳ ảo vừa ấm áp tình người. Hành trình trưởng thành của Chihiro cùng chuyến tàu trên mặt nước mang lại cảm giác chữa lành khó tả mỗi lần xem lại.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-10-25">Xem ngày 2026-10-25</time>
+                            <a class="detail-btn" href="#modal-spirited-away">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="action">
+                    <a class="poster-link" href="#modal-dune-two" aria-label="Xem review chi tiết phim Dune: Part Two">
+                        <img src="assets/posters/dune-two.jpg" alt="Poster phim Dune: Part Two" loading="lazy">
+                        <span class="score-badge">★ 9.3</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-action">Action</span>
+                            <span class="year-text">2024 · MV-04</span>
+                        </div>
+                        <h3><a href="#modal-dune-two">Dune: Part Two</a></h3>
+                        <p class="director">Đạo diễn: Denis Villeneuve</p>
+                        <p class="excerpt">Quy mô hình ảnh và âm thanh choáng ngợp từ đầu đến cuối. Cảnh cưỡi sâu cát trên sa mạc Arrakis và cuộc đấu tay đôi cuối phim xứng đáng là chuẩn mực điện ảnh hiện đại.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-01">Xem ngày 2026-11-01</time>
+                            <a class="detail-btn" href="#modal-dune-two">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="scifi">
+                    <a class="poster-link" href="#modal-interstellar" aria-label="Xem review chi tiết phim Interstellar">
+                        <img src="assets/posters/interstellar.jpg" alt="Poster phim Interstellar" loading="lazy">
+                        <span class="score-badge">★ 9.7</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-scifi">Sci-Fi</span>
+                            <span class="year-text">2014 · MV-05</span>
+                        </div>
+                        <h3><a href="#modal-interstellar">Interstellar</a></h3>
+                        <p class="director">Đạo diễn: Christopher Nolan</p>
+                        <p class="excerpt">Sự kết hợp hoàn hảo giữa vật lý thiên văn và tình cảm cha con thiêng liêng. Phân đoạn đọc tin nhắn sau 23 năm trên hành tinh nước lấy đi nước mắt ở mọi lần xem.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-04">Xem ngày 2026-11-04</time>
+                            <a class="detail-btn" href="#modal-interstellar">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="drama">
+                    <a class="poster-link" href="#modal-past-lives" aria-label="Xem review chi tiết phim Past Lives">
+                        <img src="assets/posters/past-lives.jpg" alt="Poster phim Past Lives" loading="lazy">
+                        <span class="score-badge">★ 9.0</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-drama">Drama</span>
+                            <span class="year-text">2023 · MV-06</span>
+                        </div>
+                        <h3><a href="#modal-past-lives">Past Lives</a></h3>
+                        <p class="director">Đạo diễn: Celine Song</p>
+                        <p class="excerpt">Nhẹ nhàng, tinh tế và đầy day dứt về khái niệm 'In-Yun' (duyên phận). Không cần cao trào ồn ào, chỉ những ánh nhìn và khoảng lặng cuối phim cũng đủ khiến người xem lặng người.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-08">Xem ngày 2026-11-08</time>
+                            <a class="detail-btn" href="#modal-past-lives">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="animation">
+                    <a class="poster-link" href="#modal-spider-verse" aria-label="Xem review chi tiết phim Across the Spider-Verse">
+                        <img src="assets/posters/spider-verse.jpg" alt="Poster phim Across the Spider-Verse" loading="lazy">
+                        <span class="score-badge">★ 9.4</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-animation">Animation</span>
+                            <span class="year-text">2023 · MV-07</span>
+                        </div>
+                        <h3><a href="#modal-spider-verse">Across the Spider-Verse</a></h3>
+                        <p class="director">Đạo diễn: Joaquim Dos Santos</p>
+                        <p class="excerpt">Mỗi vũ trụ là một phong cách hội họa độc bản bùng nổ thị giác. Nhịp phim dồn dập, nhạc nền hip-hop bắt tai và câu chuyện phản kháng định mệnh của Miles cực kỳ cuốn.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-12">Xem ngày 2026-11-12</time>
+                            <a class="detail-btn" href="#modal-spider-verse">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="action">
+                    <a class="poster-link" href="#modal-top-gun" aria-label="Xem review chi tiết phim Top Gun: Maverick">
+                        <img src="assets/posters/top-gun.jpg" alt="Poster phim Top Gun: Maverick" loading="lazy">
+                        <span class="score-badge">★ 9.1</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-action">Action</span>
+                            <span class="year-text">2022 · MV-08</span>
+                        </div>
+                        <h3><a href="#modal-top-gun">Top Gun: Maverick</a></h3>
+                        <p class="director">Đạo diễn: Joseph Kosinski</p>
+                        <p class="excerpt">Những pha không chiến quay thật trên buồng lái mang lại cảm giác chân thực và nghẹt thở đến từng giây. Phần tiếp nối hoàn hảo tôn vinh tinh thần điện ảnh cổ điển.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-16">Xem ngày 2026-11-16</time>
+                            <a class="detail-btn" href="#modal-top-gun">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="scifi">
+                    <a class="poster-link" href="#modal-eeaao" aria-label="Xem review chi tiết phim Everything Everywhere All at Once">
+                        <img src="assets/posters/eeaao.jpg" alt="Poster phim Everything Everywhere All at Once" loading="lazy">
+                        <span class="score-badge">★ 9.2</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-scifi">Sci-Fi</span>
+                            <span class="year-text">2022 · MV-09</span>
+                        </div>
+                        <h3><a href="#modal-eeaao">Everything Everywhere All at Once</a></h3>
+                        <p class="director">Đạo diễn: Daniel Kwan & Daniel Scheinert</p>
+                        <p class="excerpt">Điên rồ, hỗn loạn ở nửa đầu nhưng lại lắng đọng sâu sắc về tình mẫu tử và giá trị của những điều bình dị ở hồi kết. Một trải nghiệm đa vũ trụ có một không hai.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-20">Xem ngày 2026-11-20</time>
+                            <a class="detail-btn" href="#modal-eeaao">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="movie-card" data-genre="animation">
+                    <a class="poster-link" href="#modal-coco" aria-label="Xem review chi tiết phim Coco">
+                        <img src="assets/posters/coco.jpg" alt="Poster phim Coco" loading="lazy">
+                        <span class="score-badge">★ 9.5</span>
+                        <span class="hover-hint">Đọc review ↗</span>
+                    </a>
+                    <div class="card-body">
+                        <div class="card-meta">
+                            <span class="genre-pill pill-animation">Animation</span>
+                            <span class="year-text">2017 · MV-10</span>
+                        </div>
+                        <h3><a href="#modal-coco">Coco</a></h3>
+                        <p class="director">Đạo diễn: Lee Unkrich</p>
+                        <p class="excerpt">Bữa tiệc sắc màu lễ hội Día de los Muertos rực rỡ cùng thông điệp gia đình chạm đến trái tim mọi lứa tuổi. Giai điệu Remember Me vang lên cuối phim thực sự vỡ òa.</p>
+                        <div class="card-footer">
+                            <time datetime="2026-11-24">Xem ngày 2026-11-24</time>
+                            <a class="detail-btn" href="#modal-coco">Chi tiết</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="table-section" id="table-view" aria-labelledby="table-heading">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">BẢNG TỔNG HỢP NHANH</span>
+                    <h2 id="table-heading">Nhật ký chấm điểm điện ảnh</h2>
+                    <p>Tra cứu nhanh mã phim, năm phát hành, đạo diễn và mức độ đề xuất.</p>
+                </div>
+            </div>
+            <div class="table-wrap">
+                <table class="review-table">
+                    <thead>
+                        <tr>
+                            <th>Mã</th>
+                            <th>Tên phim</th>
+                            <th>Đạo diễn</th>
+                            <th>Năm</th>
+                            <th>Thể loại</th>
+                            <th>Điểm</th>
+                            <th>Đề xuất</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <td>MV-01</td>
+                        <td><a href='#modal-inception'><strong>Inception</strong></a></td>
+                        <td>Christopher Nolan</td>
+                        <td>2010</td>
+                        <td>Sci-Fi</td>
+                        <td><span class='table-score'>★ 9.5</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-02</td>
+                        <td><a href='#modal-parasite'><strong>Parasite (Ký Sinh Trùng)</strong></a></td>
+                        <td>Bong Joon-ho</td>
+                        <td>2019</td>
+                        <td>Drama</td>
+                        <td><span class='table-score'>★ 9.8</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-03</td>
+                        <td><a href='#modal-spirited-away'><strong>Spirited Away</strong></a></td>
+                        <td>Hayao Miyazaki</td>
+                        <td>2001</td>
+                        <td>Animation</td>
+                        <td><span class='table-score'>★ 9.6</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-04</td>
+                        <td><a href='#modal-dune-two'><strong>Dune: Part Two</strong></a></td>
+                        <td>Denis Villeneuve</td>
+                        <td>2024</td>
+                        <td>Action</td>
+                        <td><span class='table-score'>★ 9.3</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-05</td>
+                        <td><a href='#modal-interstellar'><strong>Interstellar</strong></a></td>
+                        <td>Christopher Nolan</td>
+                        <td>2014</td>
+                        <td>Sci-Fi</td>
+                        <td><span class='table-score'>★ 9.7</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-06</td>
+                        <td><a href='#modal-past-lives'><strong>Past Lives</strong></a></td>
+                        <td>Celine Song</td>
+                        <td>2023</td>
+                        <td>Drama</td>
+                        <td><span class='table-score'>★ 9.0</span></td>
+                        <td>Xem chiêm nghiệm</td>
+                    </tr>
+                    <tr>
+                        <td>MV-07</td>
+                        <td><a href='#modal-spider-verse'><strong>Across the Spider-Verse</strong></a></td>
+                        <td>Joaquim Dos Santos</td>
+                        <td>2023</td>
+                        <td>Animation</td>
+                        <td><span class='table-score'>★ 9.4</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-08</td>
+                        <td><a href='#modal-top-gun'><strong>Top Gun: Maverick</strong></a></td>
+                        <td>Joseph Kosinski</td>
+                        <td>2022</td>
+                        <td>Action</td>
+                        <td><span class='table-score'>★ 9.1</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-09</td>
+                        <td><a href='#modal-eeaao'><strong>Everything Everywhere All at Once</strong></a></td>
+                        <td>Daniel Kwan & Daniel Scheinert</td>
+                        <td>2022</td>
+                        <td>Sci-Fi</td>
+                        <td><span class='table-score'>★ 9.2</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    <tr>
+                        <td>MV-10</td>
+                        <td><a href='#modal-coco'><strong>Coco</strong></a></td>
+                        <td>Lee Unkrich</td>
+                        <td>2017</td>
+                        <td>Animation</td>
+                        <td><span class='table-score'>★ 9.5</span></td>
+                        <td>Rất khuyên xem</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="form-section" id="add-review" aria-labelledby="form-heading">
+            <div class="section-header">
+                <div>
+                    <span class="eyebrow">THÊM BẢN GHI MỚI</span>
+                    <h2 id="form-heading">Ghi nhận đánh giá sau khi xem phim</h2>
+                    <p>Lưu lại cảm xúc của bạn ngay khi bộ phim vừa khép lại.</p>
+                </div>
+            </div>
+
+            <div class="form-wrapper">
+                <form class="review-form" action="review-submitted.html" method="get">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="movie-title">Tên phim <span class="req">*</span></label>
+                            <input type="text" id="movie-title" name="title" placeholder="Ví dụ: Oppenheimer" minlength="2" maxlength="100" required>
+                        </div>
+                        <div class="field">
+                            <label for="movie-director">Đạo diễn <span class="req">*</span></label>
+                            <input type="text" id="movie-director" name="director" placeholder="Ví dụ: Christopher Nolan" minlength="2" maxlength="80" required>
+                        </div>
+                        <div class="field">
+                            <label for="release-year">Năm phát hành <span class="req">*</span></label>
+                            <input type="number" id="release-year" name="year" placeholder="2023" min="1900" max="2026" required>
+                        </div>
+                        <div class="field">
+                            <label for="movie-genre-select">Thể loại <span class="req">*</span></label>
+                            <select id="movie-genre-select" name="genre" required>
+                                <option value="" selected disabled>Chọn thể loại phim</option>
+                                <option value="Sci-Fi">Sci-Fi (Khoa học viễn tưởng)</option>
+                                <option value="Drama">Drama (Tâm lý - Chính kịch)</option>
+                                <option value="Action">Action (Hành động - Phiêu lưu)</option>
+                                <option value="Animation">Animation (Hoạt hình)</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="movie-rating">Điểm đánh giá (1.0 – 10.0) <span class="req">*</span></label>
+                            <input type="number" id="movie-rating" name="rating" step="0.1" min="1" max="10" placeholder="9.0" required>
+                        </div>
+                        <div class="field">
+                            <label for="watch-date">Ngày xem phim</label>
+                            <input type="date" id="watch-date" name="watch_date">
+                        </div>
+                        <div class="field full">
+                            <label for="poster-upload">Ảnh poster phim</label>
+                            <input type="file" id="poster-upload" name="poster" accept="image/*">
+                        </div>
+                        <div class="field full">
+                            <label for="quote">Câu thoại tâm đắc</label>
+                            <textarea id="quote" name="quote" rows="4" placeholder="Câu thoại nào trong phim khiến bạn tâm đắc nhất?"></textarea>
+                        </div>
+                        <div class="field full">
+                            <label for="movie-review">Nhận xét &amp; cảm nhận chi tiết <span class="req">*</span></label>
+                            <textarea id="movie-review" name="review" rows="4" placeholder="Điều gì làm bạn ấn tượng nhất về kịch bản, diễn xuất, âm nhạc hay thông điệp của bộ phim?" required></textarea>
+                        </div>
+                    </div>
+
+                    <fieldset class="radio-group">
+                        <legend>Mức độ đề xuất cho người khác</legend>
+                        <label><input type="radio" name="recommend" value="must-watch" checked> Rất khuyên xem</label>
+                        <label><input type="radio" name="recommend" value="worth-it"> Đáng xem giải trí</label>
+                        <label><input type="radio" name="recommend" value="skip"> Cân nhắc trước khi xem</label>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="reset" class="btn btn-ghost">Xóa</button>
+                        <button type="submit" class="btn btn-primary">Lưu</button>
+                    </div>
+                </form>
+
+                <aside class="guide-box">
+                    <span class="eyebrow">TIÊU CHÍ CHẤM ĐIỂM</span>
+                    <h3>Thang điểm CineLog</h3>
+                    <ul class="score-guide">
+                        <li><strong>9.0 – 10.0:</strong> Kiệt tác điện ảnh, xuất sắc từ kịch bản đến hình ảnh và cảm xúc.</li>
+                        <li><strong>8.0 – 8.9:</strong> Phim rất hay, cuốn hút và đáng xem lại nhiều lần.</li>
+                        <li><strong>7.0 – 7.9:</strong> Giải trí tốt, tròn trịa nhưng chưa tạo dấu ấn đột phá.</li>
+                        <li><strong>Dưới 7.0:</strong> Còn nhiều hạn chế về nhịp phim hoặc cách triển khai.</li>
+                    </ul>
+                    <p class="form-note">Lưu ý: Ứng dụng hoạt động hoàn toàn bằng HTML5 &amp; CSS3 tĩnh, dữ liệu biểu mẫu sẽ chuyển sang trang xác nhận sau khi gửi.</p>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span>🎬 <strong>CineLog</strong> — Nhật ký điện ảnh cá nhân</span>
+            <span>WDLab03 · Xây dựng thuần HTML5 &amp; CSS3</span>
+        </div>
+    </footer>
+
+    <section class="modal" id="modal-inception" aria-label="Chi tiết đánh giá Inception">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/inception.jpg" alt="Poster phim Inception">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-01 · SCI-FI · 2010</span>
+                    <h2>Inception</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Christopher Nolan</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.5 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-10-12</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“An idea is like a virus. Resilient. Highly contagious.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Cấu trúc giấc mơ lồng giấc mơ cực kỳ chặt chẽ, càng xem lại càng thấy nhiều chi tiết cài cắm tinh tế từ phần âm nhạc của Hans Zimmer đến cái kết con quay lửng lơ đầy ám ảnh.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-parasite" aria-label="Chi tiết đánh giá Parasite (Ký Sinh Trùng)">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/parasite.jpg" alt="Poster phim Parasite (Ký Sinh Trùng)">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-02 · DRAMA · 2019</span>
+                    <h2>Parasite (Ký Sinh Trùng)</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Bong Joon-ho</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.8 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-10-18</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“You know what kind of plan never fails? No plan at all.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Nhịp phim chuyển từ hài hước châm biếm sang kịch tính nghẹt thở quá mượt mà. Từng khung hình phân tầng không gian trên - dưới khắc họa khoảng cách giàu nghèo sắc lẹm.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-spirited-away" aria-label="Chi tiết đánh giá Spirited Away">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/spirited-away.jpg" alt="Poster phim Spirited Away">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-03 · ANIMATION · 2001</span>
+                    <h2>Spirited Away</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Hayao Miyazaki</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.6 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-10-25</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“Once you've met someone you never really forget them.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Thế giới linh hồn vừa kỳ ảo vừa ấm áp tình người. Hành trình trưởng thành của Chihiro cùng chuyến tàu trên mặt nước mang lại cảm giác chữa lành khó tả mỗi lần xem lại.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-dune-two" aria-label="Chi tiết đánh giá Dune: Part Two">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/dune-two.jpg" alt="Poster phim Dune: Part Two">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-04 · ACTION · 2024</span>
+                    <h2>Dune: Part Two</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Denis Villeneuve</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.3 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-01</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“May thy knife chip and shatter.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Quy mô hình ảnh và âm thanh choáng ngợp từ đầu đến cuối. Cảnh cưỡi sâu cát trên sa mạc Arrakis và cuộc đấu tay đôi cuối phim xứng đáng là chuẩn mực điện ảnh hiện đại.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-interstellar" aria-label="Chi tiết đánh giá Interstellar">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/interstellar.jpg" alt="Poster phim Interstellar">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-05 · SCI-FI · 2014</span>
+                    <h2>Interstellar</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Christopher Nolan</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.7 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-04</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“Love is the one thing we're capable of perceiving that transcends time and space.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Sự kết hợp hoàn hảo giữa vật lý thiên văn và tình cảm cha con thiêng liêng. Phân đoạn đọc tin nhắn sau 23 năm trên hành tinh nước lấy đi nước mắt ở mọi lần xem.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-past-lives" aria-label="Chi tiết đánh giá Past Lives">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/past-lives.jpg" alt="Poster phim Past Lives">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-06 · DRAMA · 2023</span>
+                    <h2>Past Lives</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Celine Song</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.0 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-08</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Xem chiêm nghiệm</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“If two strangers even walk by each other in the street and their clothes accidentally brush, that means there have been 8,000 layers of In-Yun between them.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Nhẹ nhàng, tinh tế và đầy day dứt về khái niệm 'In-Yun' (duyên phận). Không cần cao trào ồn ào, chỉ những ánh nhìn và khoảng lặng cuối phim cũng đủ khiến người xem lặng người.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-spider-verse" aria-label="Chi tiết đánh giá Across the Spider-Verse">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/spider-verse.jpg" alt="Poster phim Across the Spider-Verse">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-07 · ANIMATION · 2023</span>
+                    <h2>Across the Spider-Verse</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Joaquim Dos Santos</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.4 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-12</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“Everyone keeps telling me how my story is supposed to go. Nah. I'm-a do my own thing.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Mỗi vũ trụ là một phong cách hội họa độc bản bùng nổ thị giác. Nhịp phim dồn dập, nhạc nền hip-hop bắt tai và câu chuyện phản kháng định mệnh của Miles cực kỳ cuốn.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-top-gun" aria-label="Chi tiết đánh giá Top Gun: Maverick">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/top-gun.jpg" alt="Poster phim Top Gun: Maverick">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-08 · ACTION · 2022</span>
+                    <h2>Top Gun: Maverick</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Joseph Kosinski</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.1 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-16</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“It's not the plane, it's the pilot.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Những pha không chiến quay thật trên buồng lái mang lại cảm giác chân thực và nghẹt thở đến từng giây. Phần tiếp nối hoàn hảo tôn vinh tinh thần điện ảnh cổ điển.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-eeaao" aria-label="Chi tiết đánh giá Everything Everywhere All at Once">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/eeaao.jpg" alt="Poster phim Everything Everywhere All at Once">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-09 · SCI-FI · 2022</span>
+                    <h2>Everything Everywhere All at Once</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Daniel Kwan & Daniel Scheinert</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.2 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-20</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“In another life, I would have really liked just doing laundry and taxes with you.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Điên rồ, hỗn loạn ở nửa đầu nhưng lại lắng đọng sâu sắc về tình mẫu tử và giá trị của những điều bình dị ở hồi kết. Một trải nghiệm đa vũ trụ có một không hai.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="modal" id="modal-coco" aria-label="Chi tiết đánh giá Coco">
+        <a class="modal-backdrop" href="#catalog" aria-label="Đóng hộp thoại"></a>
+        <div class="modal-dialog">
+            <a class="modal-close" href="#catalog" aria-label="Đóng">×</a>
+            <div class="modal-grid">
+                <img class="modal-poster" src="assets/posters/coco.jpg" alt="Poster phim Coco">
+                <div class="modal-info">
+                    <span class="eyebrow">MV-10 · ANIMATION · 2017</span>
+                    <h2>Coco</h2>
+                    <p class="modal-director">Đạo diễn: <strong>Lee Unkrich</strong></p>
+                    <div class="modal-stats">
+                        <div class="stat-pill"><span>Điểm đánh giá</span><strong>★ 9.5 / 10</strong></div>
+                        <div class="stat-pill"><span>Ngày xem</span><strong>2026-11-24</strong></div>
+                        <div class="stat-pill"><span>Đề xuất</span><strong>Rất khuyên xem</strong></div>
+                    </div>
+                    <blockquote class="movie-quote">“Remember me, though I have to say goodbye.”</blockquote>
+                    <div class="review-full">
+                        <h3>Cảm nhận chi tiết</h3>
+                        <p>Bữa tiệc sắc màu lễ hội Día de los Muertos rực rỡ cùng thông điệp gia đình chạm đến trái tim mọi lứa tuổi. Giai điệu Remember Me vang lên cuối phim thực sự vỡ òa.</p>
+                    </div>
+                    <a class="btn btn-primary" href="#catalog">← Quay lại danh sách phim</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

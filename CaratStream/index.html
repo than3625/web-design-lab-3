@@ -1,0 +1,3906 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CaratStream</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+    <input class="filter-control" type="radio" name="genre" id="filter-all" checked>
+    <input class="filter-control" type="radio" name="genre" id="filter-energy">
+    <input class="filter-control" type="radio" name="genre" id="filter-upbeat">
+    <input class="filter-control" type="radio" name="genre" id="filter-healing">
+    <input class="filter-control" type="radio" name="genre" id="filter-emotional">
+    <aside class="sidebar">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">💎</span>Carat<span>Stream</span>
+        </a>
+        <div class="side-label">Khám phá</div>
+        <nav aria-label="Điều hướng chính">
+            <a class="nav-link active" href="#home">
+                <span class="nav-icon">🏠</span>Trang chủ
+            </a>
+            <a class="nav-link" href="#album">
+                <span class="nav-icon">📄</span>Album
+            </a>
+            <a class="nav-link" href="#library">
+                <span class="nav-icon">🎵</span>Thư viện
+            </a>
+            <a class="nav-link" href="#add-song">
+                <span class="nav-icon">+</span>Thêm bài hát
+            </a>
+        </nav>
+        <div class="side-label">Chủ đề</div>
+        <nav aria-label="Thể loại nhạc">
+            <label class="nav-link" for="filter-energy"><span class="nav-icon">⚡</span>Energy</label>
+            <label class="nav-link" for="filter-upbeat"><span class="nav-icon">✨</span>Upbeat</label>
+            <label class="nav-link" for="filter-healing"><span class="nav-icon">🌿</span>Healing</label>
+            <label class="nav-link" for="filter-emotional"><span class="nav-icon">💧</span>Emotional</label>
+        </nav>
+        <div class="small-card">
+            <strong>✨ 13 + 3 + 1 = 17</strong>
+            <p>Nơi âm nhạc của SEVENTEEN kết nối mọi cảm xúc của bạn.</p>
+        </div>
+    </aside>
+    <main class="main" id="home">
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">Say The Name, SEVENTEEN</span>
+                <h1>Thư viện của tôi</h1>
+            </div>
+            <div class="top-actions">
+                <a class="btn btn-outline" href="#add-song">+ Thêm nhạc</a>
+                <img src="assets/avatar.jpg" alt="" class="avatar">
+            </div>
+        </header>
+        <section class="hero" aria-label="Giới thiệu nổi bật">
+            <div>
+                <span class="chip">Carat's Pick</span>
+                <h2>Super (손오공)<br><em>Bùng nổ năng lượng.</em></h2>
+                <p>Khởi đầu ngày mới với giai điệu mạnh mẽ và tinh thần không bao giờ bỏ cuộc từ SEVENTEEN. Nhấn phát ngay để nạp đầy năng lượng!</p>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="#super">Nghe ngay!</a>
+                    <a class="btn btn-outline" href="#library">Khám phá thêm những bài hát khác 💎</a>
+                </div>
+            </div>
+            <img class="hero-art" src="assets/covers/FML.jpg" alt="Bìa bài hát Super trong album FML">
+        </section>
+        <section class="stats" aria-label="Tổng quan thư viện">
+            <div class="stats">
+                <b>36</b>
+                <span>Bài hát</span>
+            </div>
+            <div class="stats">
+                <b>20</b>
+                <span>Album</span>
+            </div>
+            <div class="stats">
+                <b>4</b>
+                <span>Thể loại</span>
+            </div>
+        </section>
+        <section id="album" aria-labelledby="album-title">
+            <div class="section-header">
+                <div>
+                    <h2 id="album-title">Hãy chọn album mà bạn muốn nghe</h2>
+                    <p>Và khám phá các giai điệu bên trong</p>
+                </div>
+            </div>
+            <div class="album-grid">
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                        <h3>Happy Burstday</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#thunder" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>Thunder</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#jungle" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>Jungle</strong>
+                                    <small>S.COUPS</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#99.9%" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>99.9%</strong>
+                                    <small>WONWOO</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#shining-star" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>Shining Star</strong>
+                                    <small>VERNON</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#destiny" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>Destiny</strong>
+                                    <small>WOOZI</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#raindrops" class="list-item">
+                                <img src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover">
+                                <span>
+                                    <strong>Raindrops</strong>
+                                    <small>SEUNGKWAN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover">
+                        <h3>17 Is Right Here</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#maestro" class="list-item">
+                                <img src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover">
+                                <span>
+                                    <strong>MAESTRO</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#lalali" class="list-item">
+                                <img src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover">
+                                <span>
+                                    <strong>LALALI</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#99.9%" class="list-item">
+                                <img src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover">
+                                <span>
+                                    <strong>99.9%</strong>
+                                    <small>WONWOO</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/FML.jpg" alt="FML album cover">
+                        <h3>FML</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#super" class="list-item">
+                                <img src="assets/covers/FML.jpg" alt="FML album cover">
+                                <span>
+                                    <strong>Super</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#fire" class="list-item">
+                                <img src="assets/covers/FML.jpg" alt="FML album cover">
+                                <span>
+                                    <strong>Fire</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/SpillTheFeels.jpg" alt="Spill The Feels album cover">
+                        <h3>Spill The Feels</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#water" class="list-item">
+                                <img src="assets/covers/SpillTheFeels.jpg" src="Spill The Feels album cover">
+                                <span>
+                                    <strong>Water</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/AnOde.jpg" alt="An Ode album cover">
+                        <h3>An Ode</h3>
+                    </summary>
+                    <ul>
+                        <li>
+                            <a href="#back-it-up" class="list-item">
+                                <img src="assets/covers/AnOde.jpg" alt="An Ode album cover">
+                                <span>
+                                    <strong>Back it up</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#snap-shoot" class="list-item">
+                                <img src="assets/covers/AnOde.jpg" alt="An Ode album cover">
+                                <span>
+                                    <strong>Snap Shoot</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/HypeVibes.jpg" alt="Hype Vibes album cover">
+                        <h3>Hype Vibes</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#fiesta" class="list-item">
+                                <img src="assets/covers/HypeVibes.jpg" alt="Hype Vibes album cover">
+                                <span>
+                                    <strong>Fiesta</strong>
+                                    <small>CXM</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#pretty-woman" class="list-item">
+                                <img src="assets/covers/HypeVibes.jpg" alt="Hype Vibes album cover">
+                                <span>
+                                    <strong>5, 4, 3 (Pretty Woman)</strong>
+                                    <small>CXM</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Sector17.jpg" alt="Sector 17 album cover">
+                        <h3>Sector 17</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#cheers" class="list-item">
+                                <img src="assets/covers/Sector17.jpg" alt="Sector 17 album cover">
+                                <span>
+                                    <strong>CHEERS</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#circles" class="list-item">
+                                <img src="assets/covers/Sector17.jpg" alt="Sector 17 album cover">
+                                <span>
+                                    <strong>Circles</strong>á
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#if-you-leave-me" class="list-item">
+                                <img src="assets/covers/Sector17.jpg" alt="Sector 17 album cover">
+                                <span>
+                                    <strong>If you leave me</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/YourChoice.jpg" alt="Your Choice album cover">
+                        <h3>Your Choice</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#gam3-bo1" class="list-item">
+                                <img src="assets/covers/YourChoice.jpg" alt="Your Choice album cover">
+                                <span>
+                                    <strong>GAM3 BO1</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Love&Letter.jpg" alt="Love & Letter album cover">
+                        <h3>Love & Letter</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#very-nice" class="list-item">
+                                <img src="assets/covers/Love&Letter.jpg" alt="Love & Letter album cover">
+                                <span>
+                                    <strong>Very Nice</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#pretty-u" class="list-item">
+                                <img src="assets/covers/Love&Letter.jpg" alt="Love & Letter album cover">
+                                <span>
+                                    <strong>Pretty U</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/17carat.jpg" alt="17 Carat album cover">
+                        <h3>17 Carat</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#adore-u" class="list-item">
+                                <img src="assets/covers/17carat.jpg" alt="17 Carat album cover">
+                                <span>
+                                    <strong>Adore U</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/SeventeenthHeaven.jpg" alt="Seventeenth Heaven album cover">
+                        <h3>Seventeenth Heaven</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#god-of-music" class="list-item">
+                                <img src="assets/covers/SeventeenthHeaven.jpg" alt="Seventeenth Heaven album cover">
+                                <span>
+                                    <strong>God Of Music</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#yawn" class="list-item">
+                                <img src="assets/covers/SeventeenthHeaven.jpg" alt="Seventeenth Heaven album cover">
+                                <span>
+                                    <strong>Yawn</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/SecondWind.jpg" alt="Second Wind album cover">
+                        <h3>Second Wind</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#fighting" class="list-item">
+                                <img src="assets/covers/SecondWind.jpg" alt="Second Wind album cover">
+                                <span>
+                                    <strong>Fighting</strong>
+                                    <small>BSS</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/JustDoIt.jpg" alt="Just Do It album cover">
+                        <h3>Just Do It</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#just-do-it" class="list-item">
+                                <img src="assets/covers/JustDoIt.jpg" alt="Just Do It album cover">
+                                <span>
+                                    <strong>Just Do It</strong>
+                                    <small>BSS</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Teleparty.jpg" alt="Teleparty album cover">
+                        <h3>Teleparty</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#cbz" class="list-item">
+                                <img src="assets/covers/Teleparty.jpg" alt="Teleparty album cover">
+                                <span>
+                                    <strong>CBZ (Prime Time)</strong>
+                                    <small>BSS</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/YouMadeMyDawn.jpg" alt="You Made My Dawn album cover">
+                        <h3>You Made My Dawn</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#hug" class="list-item">
+                                <img src="assets/covers/YouMadeMyDawn.jpg" alt="You Made My Dawn album cover">
+                                <span>
+                                    <strong>Hug</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Attaca.jpg" alt="Attaca album cover">
+                        <h3>Attaca</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#to-you" class="list-item">
+                                <img src="assets/covers/Attaca.jpg" alt="Attaca album cover">
+                                <span>
+                                    <strong>To You</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Al1.jpg" alt="Al1 album cover">
+                        <h3>Al1</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#habit" class="list-item">
+                                <img src="assets/covers/Al1.jpg" alt="Al1 album cover">
+                                <span>
+                                    <strong>Habit</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Senerade.jpg" alt="Senerade album cover">
+                        <h3>Senerade</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#blue" class="list-item">
+                                <img src="assets/covers/Senerade.jpg" alt="Senerade album cover">
+                                <span>
+                                    <strong>Blue</strong>
+                                    <small>DXS</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/Henggarae.jpg" alt="Heng:garae album cover">
+                        <h3>Heng:garae</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#kidult" class="list-item">
+                                <img src="assets/covers/Henggarae.jpg" alt="Heng:garae album cover">
+                                <span>
+                                    <strong>Kidult</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#together" class="list-item">
+                                <img src="assets/covers/Henggarae.jpg" alt="Heng:garae album cover">
+                                <span>
+                                    <strong>Together</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+                <details class="album-group">
+                    <summary class="album-header">
+                        <img src="assets/covers/TeenAge.jpg" alt="TEEN, AGE album cover">
+                        <h3>TEEN, AGE</h3>
+                    </summary>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#campfire" class="list-item">
+                                <img src="assets/covers/TeenAge.jpg" alt="TEEN, AGE album cover">
+                                <span>
+                                    <strong>Campfire</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="song-list">
+                        <li>
+                            <a href="#pinwheel" class="list-item">
+                                <img src="assets/covers/TeenAge.jpg" alt="TEEN, AGE album cover">
+                                <span>
+                                    <strong>Pinwheel</strong>
+                                    <small>SEVENTEEN</small>
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </details>
+            </div>
+        </section>
+        <section id="library" aria-labelledby="library-title">
+            <div class="section-header">
+                <div>
+                    <h2 id="library-title">Khám phá các giai điệu cùng SEVENTEEN</h2>
+                    <p>Lắng nghe các giai điệu và dõi theo từng lyrics</p>
+                </div>
+                <div class="filters" aria-label="Lọc thể loại">
+                    <label for="filter-all">Tất cả</label>
+                    <label for="filter-energy">Energy</label>
+                    <label for="filter-upbeat">Upbeat</label>
+                    <label for="filter-healing">Healing</label>
+                    <label for="filter-emotional">Emotional</label>
+                </div>
+            </div>
+            <div class="gallery">
+                <article class="song" id="thunder" data-genre="energy">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Thunder</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">01</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>2:45</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Thunder">
+                        <source src="assets/audio/thunder.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>2:45</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                떨어져 flash 온몸이 crash
+                                회로가 미쳐버렸어 제멋대로 (멋대로)
+                                Now I'm funked up (ooh) 액셀 밟어 (ooh)
+                                Everybody say, "Whoa", "Whoa"
+                                Uh 매일 이러면 좋아, 달라진 DNA
+                                신남은 덤이야, 아, 기분 어떡해?
+                                달라진 동공을 희한하다고 다 놀려대면 어때?
+                                이게 꿈이라면 그게 더 아쉬울 것만 같은데
+                                다 모여봐, 날뛰어 보자
+                                우리 밤은 뜨거우니까
+                                친구들 ring, ring (ho) 영감도 ring, ring (hey)
+                                떠올라, 마치 번개처럼 번쩍
+                                Alo, alo, T-H-U-N-D-E-R
+                                Alo, alo 번개처럼 찾아왔다
+                                Alo, alo, T-H-U-N-D-E-R
+                                Alo, alo 떠올라, 마치 번개처럼 번쩍
+                                계속 걸려 오는 전화벨 소리
+                                번개처럼 계속 찌릿찌릿 따끔해요
+                                계속 걸려 오는 전화벨 소리
+                                번개처럼 계속 찌릿찌릿 따끔해요
+                                찌릿찌릿 like
+                                Uh 소문이 참 빨라, 또 시끌벅적해
+                                몰려드는 인파 아, 기분 어떡해?
+                                우리는 뜬구름 운전하지 않아, 걱정 마시게
+                                시간을 정확히 열일곱 시 열일곱 분 맞춰 놓게
+                                다 모여봐, 날뛰어 보자
+                                우리 밤은 뜨거우니까
+                                그때 마침 ring, ring (ho) 영감도 ring, ring (hey)
+                                떠올라, 마치 번개처럼 번쩍
+                                Alo, alo, T-H-U-N-D-E-R
+                                Alo, alo 번개처럼 찾아왔다
+                                Alo, alo, T-H-U-N-D-E-R
+                                Alo, alo 떠올라, 마치 번개처럼 번쩍
+                                계속 걸려 오는 전화벨 소리
+                                번개처럼 계속 찌릿찌릿 따끔해요
+                                계속 걸려 오는 전화벨 소리
+                                번개처럼 계속 찌릿찌릿 따끔해요
+                                찌릿찌릿, 찌릿찌릿 like
+                                떠올라, 마치 번개처럼 번쩍
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="maestro" data-genre="energy">
+                    <img class="song-image" src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>MAESTRO</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">02</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-17-is-right-here">17 Is Right Here</span>
+                        <span>3:19</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Maestro">
+                        <source src="assets/audio/maestro.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>17 Is Right Here</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2024</dd>
+                                <dt>Thời lượng</dt><dd>3:19</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                SEVENTEEN right here
+                                시작하자 tuning, 맞춰볼까?
+                                하나의 음정 기준에 맞춰, play it
+                                SEVENTEEN의 스케르초, 아무래도 조금 특이해도
+                                북을 치고 줄을 튕겨, 따다라, 따다라, 따다라다 (ah, yeah)
+                                상관없지 이게 classic or new thang
+                                또 새로운 조합은 우리 자랑이니까
+                                Beat부터 melody까지, mix and match가 특기니까
+                                미쳐야만 정상이 돼, 세상을 바꾸는 우리니까, ah
+                                뜨거운 함성 두 배로 (배로), 서로를 바라본 채로 (채로)
+                                나팔을 울려 세계로, you and I, you and I
+                                Accelerando, 절정으로 올라가자
+                                높은 곳에서 울리는 소나타
+                                Mestro의 지휘에 맞춰
+                                La-la, la-la, la-la-la-la-la
+                                La-la, la-la, la-la-la-la-la
+                                La-la, la-la, la-la-la-la-la
+                                Maestro의 지휘에 맞춰
+                                Good vibe, 잃지 않고 가 절대
+                                Good life, 우리는 세계로
+                                Good vibe, 잃지 않고 가 절대
+                                Maestro의 (yeah) 지휘에 맞춰
+                                리듬을 바꿨다
+                                이렇게 techno와
+                                조합해, 뭐든지 가능해
+                                주문해, 만들어 드릴게
+                                이 작품의 완성을 함께할 때
+                                비로소 하나 되는 우릴 보네
+                                복잡한 음정과 리듬에서도
+                                I'll always be with you
+                                Accelerando, 절정으로 올라가자
+                                높은 곳에서 울리는 소나타
+                                Maestro의 지휘에 맞춰
+                                La-la, la-la, la-la-la-la-la
+                                La-la, la-la, la-la-la-la-la
+                                La-la, la-la, la-la-la-la-la
+                                Maestro의 지휘에 맞춰
+                                Good vibe, 잃지 않고 가 절대
+                                Good life, 우리는 세계로
+                                Good vibe, 잃지 않고 가 절대
+                                Maestro의 지휘에 맞춰
+                                리듬은 따다다라다, brass는 바바바람바
+                                조화로운 우리 서로를 봐
+                                더 세게 몰아쳐, 점점 더 crescendo
+                                마지막 악장에, 템포는 a tempo
+                                Yeah, yeah, yeah (maestro의 지휘에 맞춰)
+                                Maestro의 지휘에 맞춰
+                                Good vibe, 잃지 않고 가 절대 (la-la, la-la, la-la-la-la-la)
+                                Good life, 우리는 세계로 (la-la, la-la, la-la-la-la-la)
+                                Good vibe, 잃지 않고 가 절대 (la-la, la-la, la-la-la-la-la)
+                                Maestro의 지휘에 맞춰
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="super" data-genre="energy">
+                    <img class="song-image" src="assets/covers/FML.jpg" alt="FML album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Super</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">03</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-fml">FML</span>
+                        <span>3:21</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Super">
+                        <source src="assets/audio/super.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>FML</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2023</dd>
+                                <dt>Thời lượng</dt><dd>3:21</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                Ooh-ooh-ah-ah-ah
+                                Ah-ah-ah-ah-ah, yeah-eh
+                                SEVENTEEN right here
+
+                                땅을 보고 계속 올랐지 정상까지
+                                많은 시련은 보란 듯이, I always win
+                                강한 마음이 중요하지 (중요하지)
+                                미래는 도망가지 않아 내가 놓기 전까지
+
+                                Da-rum-da-rim-da
+                                구름을 타고 여기저기로 (Hey)
+                                Da-rum-da-rim-da
+                                우리들의 긍지를 높이러 (Hey)
+                                Da-rum-da-rim-da
+                                또 다른 세계 나아가자, go
+                                이 rhythm에 맞춰
+
+                                Say, say, say, say
+                                영웅본색 like this
+                                시간과 공간에 구애받지 않는 자세
+                                힘을 다하고 쓰러져도
+                                포기를 모르고 날뛰는 중
+
+                                마치 된 것 같아 손오공
+                                마치 된 것 같아 손오공
+                                우리는 쉬지 않아 매일, make it, make it
+                                끝까지 가보자
+                                마치 된 것 같아 손오공
+
+                                I love my team, I love my crew
+                                여기까지 달리면서
+                                I love my team, I love my crew
+                                계속 달릴 수 있어 더
+                                I love my team, I love my crew
+                                여기까지 오르면서
+                                I love my team, 그 덕분에 우린
+                                마치 된 것 같아 손오공
+
+                                알리지 우리는 등장 중 (중)
+                                여전히 세대를 뒤바꿈 (꿈)
+                                멈추지 않아 뜀박 중 (중)
+                                발이 꼬여도 뒷박 쿵 (Brr)
+                                Oh, oh, pull up my 근두운
+                                Oh, oh, 성실히 수행 중
+
+                                Da-rum-da-rim-da
+                                늘어나라 하늘로 여의봉 (Hey)
+                                Da-rum-da-rim-da
+                                우리들의 매일은 come and go (Hey)
+                                Da-rum-da-rim-da
+                                모든 걸 위해 나아가자, go
+                                이 노래에 맞춰
+
+                                Say, say, say, say (Oh, yeah)
+                                영웅본색 like this
+                                시간과 공간에 구애받지 않는 자세
+                                힘을 다하고 쓰러져도
+                                포기를 모르고 날뛰는 중
+
+                                마치 된 것 같아 손오공
+                                마치 된 것 같아 손오공
+                                우리는 쉬지 않아 매일, make it, make it
+                                끝까지 가보자
+                                마치 된 것 같아 손오공
+
+                                I love my team, I love my crew
+                                여기까지 달리면서
+                                I love my team, I love my crew
+                                계속 달릴 수 있어 더
+                                I love my team, I love my crew
+                                여기까지 오르면서
+                                I love my team, 그 덕분에 우린
+                                마치 된 것 같아 손오공
+
+                                진실은 때론 잔혹해 (What's that?)
+                                거짓은 때론 달콤해 (What's that?)
+                                다정함은 때론 거짓말로 (What's that?)
+                                나쁜 것 싹 다 모아둬
+
+                                Ping 하고 불 나와
+                                Ener-energy, 기 모아 아주 다 나와
+                                Ener-energy, 한방에 아주 발사 파
+                                지금부터 다 하늘 위로 함성 발사
+                                이 노래는 이 만화의 엔딩송이다
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="fire" data-genre="energy">
+                    <img class="song-image" src="assets/covers/FML.jpg" alt="FML album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Fire</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">04</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-fml">FML</span>
+                        <span>2:39</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Fire">
+                        <source src="assets/audio/fire.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>FML</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2023</dd>
+                                <dt>Thời lượng</dt><dd>2:39</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                조심해 손 델라
+                                눈떠도 코 베인다
+                                먼저 얘네들부터 제친 다음
+                                내 차례는 오케이야
+                                자 우주공장 집합
+                                갓 만든 내 집밥
+                                차려진 식탁 첫술로 싹 다
+                                다시 잡아 기강
+                                Take Off Your Mask Now
+                                이제는 해제 Now
+                                It’s Time To Dance Now Hey
+                                Been Touring Domes Now
+                                Haven’t U Heard Now
+                                Stadium Tours Now Hey
+                                다 뚜까패 Now
+                                부정을 부정 필승 Yes I Can Now Hey
+                                Boy Band Making Bands
+                                12년째 17 Got My Back Now Hey
+                                I Got The Fire
+                                더 높이 Higher
+                                I Don’t Retire
+                                My Michelin Tire
+                                I Got The Fire
+                                더 높이 Higher
+                                I Don’t Retire
+                                I Got The Fire
+                                I Got The Fire
+                                열정은 Main Dish 덤으로 후식은 목표
+                                접시 위에 Creative 매년 올라 가격표
+                                모두 뒤로 Turning Back
+                                샴페인 터뜨려 Birthday
+                                10년 전으로 돌아가도
+                                난 또 오를 자신 있어 My Way
+                                우린 Masterpiece야
+                                비행기 안 우리끼리만 Fly Yeah
+                                머릿속 퍼즐 조각
+                                채워놓고 감상 대작
+                                I Got The 환상 I Got The 꿈
+                                이렇게 살다 죽으면 꿀
+                                Win Win Win Win
+                                I Got The Fire
+                                I Got The Fire
+                                조심해 손 델라
+                                눈떠도 코 베인다
+                                먼저 얘네들부터 제친 다음
+                                내 차례는 오케이야
+                                자 우주공장 집합
+                                갓 만든 내 집밥
+                                차려진 식탁 첫술로 싹 다
+                                다시 잡아 기강
+                                I Got The Fire
+                                I Got The Fire
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="water" data-genre="energy">
+                    <img class="song-image" src="assets/covers/SpillTheFeels.jpg" alt="Spill The Feels album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Water</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">05</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-spill-the-feels">Spill The Feels</span>
+                        <span>2:32</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Water">
+                        <source src="assets/audio/water.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Spill The Feels</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2024</dd>
+                                <dt>Thời lượng</dt><dd>2:32</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                I stand on oceans
+                                물 위를 걸어, 너는 허우적
+                                I’m taking over
+                                여전히 나는 목이 말라
+
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water water water
+
+                                우린 운이 터져 Waterfall
+                                인생은 원래 Wonderful (All day)
+                                기념일 1111 넘쳐 빼빼로 인기 (Level up)
+                                Only we can make ’em sweat
+                                Turn it up, I’ll make you hotter
+                                빨려들어 더 깊이 Like water
+                                Hold me harder
+
+                                대체 언제 나냐 땀이
+                                높은 곳은 내게 휴양지
+                                서핑 서핑 계속 전진
+                                넘어짐은 Don’t worry
+
+                                I stand on oceans
+                                물 위를 걸어, 너는 허우적
+                                I’m taking over
+                                여전히 나는 목이 말라
+
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water water water
+
+                                Ice cream
+                                I’ll be sweet, 더 차갑게
+                                긴 밤의 현실
+                                동은 터, 더 지난 뒤에
+
+                                Here comes the sun
+                                Let it beam on my skin
+                                Melt away
+                                Drop drop
+
+                                떨어져 폭포 난 또 젖어버렸어
+                                내 이름 꼴통 싹 다 마셔버렸어
+                                사랑은 부어 부어줘
+                                참견은 다물어줘
+                                지붕을 뚫어 뚫어줘 함성을 질러줘
+
+                                I stand on oceans
+                                물 위를 걸어, 너는 허우적
+                                I’m taking over
+                                여전히 나는 목이 말라
+
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water water water
+
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water water water
+                                Water water
+                                Water water water water
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="back-it-up" data-genre="energy">
+                    <img class="song-image" src="assets/covers/AnOde.jpg" alt="An Ode album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Back it up</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">06</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-an-ode">An Ode</span>
+                        <span>3:08</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Back it up">
+                        <source src="assets/audio/back-it-up.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>An Ode</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2019</dd>
+                                <dt>Thời lượng</dt><dd>3:08</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                길막마 전부 다 비켜
+                                엘사 불러도 날 못 식혀
+                                쇠뿔 달고 뛰어 일직선
+                                Back back back back back
+                                수많은 트로피들 입장
+                                그래도 목표에 집착
+                                갈증은 해소 안 돼 심장
+                                열정 이상의 붉은색이 침착돼
+                                그래서 우린 늘 안 들지 백기를
+                                매일 매일 더 넘치는 스태미나
+                                뒤는 안 봐서 부셔 백미러
+                                Yeh Back it up
+
+                                안 빠져 난 선두
+                                넘어 결승선을
+                                물 빠져도 맨땅
+                                에 노 저어서 가는
+                                쌓아둬 벽장 속
+                                이름 박힌 트로피들
+                                모자라 곧바로
+                                개척해 새로운 길을
+                                헤드라인에 적힌 이름
+                                좋아 기분 매해 이룬
+                                매진 또 매진 다 팔아 치운
+                                티켓들을 모아 곧 성을 쌓지 우리는
+
+                                Siren Siren Siren
+                                Siren Siren Siren
+
+                                Made it this far, got nothing to prove
+                                Just look back at our 발자국
+                                Better look back at yourself 아이쿠
+                                Better look back
+
+                                Back it up
+                                Back back back back back
+                                Back it up
+                                Back back back back
+
+                                길막마 전부 다 비켜
+                                엘사 불러도 날 못 식혀
+                                쇠뿔 달고 뛰어 일직선
+                                쉽게 타지마 삐딱선
+
+                                We too cool
+                                We too hot
+
+                                우리는 둘 다
+                                우리는 둘 다 Yeh
+                                길막마 전부 다 비켜
+
+                                Back back back back back
+                                Back it up
+
+                                적당히를 적당히 몰라
+                                다들 출발할 때쯤 나는 도착
+                                뒤꽁무니 쫓아 쫓아와 봤자 거긴 So far
+                                우린 가내 수공업 흉내 낼 수 없어 이만 수고하고
+
+                                Back it up
+                                I’m about to 뚫어버려 대기권
+                                Surreal echelon, maybe Salvador
+                                Moonwalking towards
+                                The man in the moon
+                                This LE VOYAGE DANS LA LUNE
+                                Bullet 안에 내 크루를 태워
+                                Shoot it straight into his 눈에
+                                푸른 지구의 인간 중에
+                                난 불시착 외계인 Brrr
+
+                                Siren Siren Siren
+                                Siren Siren Siren
+
+                                Made it this far, got nothing to prove
+                                Just look back at our 발자국
+                                Better look back at yourself 아이쿠
+                                Better look back
+
+                                Back it up
+                                Back back back back back
+                                Back it up
+                                Back back back back
+
+                                길막마 전부 다 비켜
+                                엘사 불러도 날 못 식혀
+                                쇠뿔 달고 뛰어 일직선
+                                쉽게 타지마 삐딱선
+
+                                We too cool
+                                We too hot
+
+                                우리는 둘 다
+                                우리는 둘 다 Yeh
+                                길막마 전부 다 비켜
+
+                                Back back back back back
+                                Back it up
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="fiesta" data-genre="energy">
+                    <img class="song-image" src="assets/covers/HypeVibes.jpg" alt="Hype Vibes album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Fiesta</h3>
+                            <p class="artist">CXM</p>
+                        </div>
+                        <span class="song-number">07</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-hype-vibes">Hype Vibes</span>
+                        <span>2:45</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Fiesta">
+                        <source src="assets/audio/fiesta.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>CXM</dd>
+                                <dt>Album</dt><dd>Hype Vibes</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>2:45</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                First track 등장 like a shooting star
+                                Yeah we’re going to party, it’s fiesta
+                                폰을 들고도 못 담아 내 춤을
+                                더 알고 싶어 쭉 당기지 줌을
+
+                                You could never guess my 현 위치 really
+                                날 찾느라 바쁘지 대한민국 월리
+                                I’m in 동서남북 taki taki taki taki
+                                우리 둘이 짝 찌릿 찌릿 찌릿
+
+                                (Just for us) Life’s too quick
+                                (Just for us) If you ride the beat
+                                바퀴 굴려 오늘 밤은 포뮬러
+                                CxM double up 이치고
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                Don’t get in our circle 가짜인 것들
+                                큰물에서 노는 놈들 우리 무리는 만석 umm
+                                예의를 바랐다면 개나 줘서 없어 버릇
+                                I don’t move for money 너랑 말 안 섞음
+
+                                등장 곡 808 CxM up
+                                가득 채워 cup bottoms up 널 끄덕여
+                                뜨뜻미지근한 분위기에 불붙여
+                                얘도 쟤도 약속이라도 한 듯 엉겨 붙어
+
+                                (Just for us) Life’s too quick
+                                (Just for us) If you ride the beat
+                                바퀴 굴려 오늘 밤은 포뮬러
+                                CxM double up 이치고
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                우린 beep beep 울려 계속 go all night
+                                끝나지 않을 bucked up night
+                                Don’t ride with the fakes
+                                We move at night
+                                같이 놀아 up all night
+
+                                우린 beep beep 울려 계속 go all night
+                                해 볼 때까지 bucked up night
+                                Don’t ride with the fakes
+                                We move at night
+                                우리끼리 keep it tight
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                LA TA TA TA TA TA (Yeah yeah yeah)
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+
+                                LA TA TA TA TA TA
+                                LA TA TA TA TA TA
+                                Fiesta Fiesta
+                                We gon’ party party like a rock star
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="lalali" data-genre="energy">
+                    <img class="song-image" src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>LALALI</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">08</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-17-is-right-here">17 Is Right Here</span>
+                        <span>2:52</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Lalali">
+                        <source src="assets/audio/lalali.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>17 Is Right Here</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2024</dd>
+                                <dt>Thời lượng</dt><dd>2:52</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                품행이 어쩐다고
+                                내가 니 말을 듣겠냐고
+                                그렇게 할 일 없냐고
+                                도저히 너처럼 못 살아
+                                Music blasting 창 다 깨버려
+                                F the neighbors 스피커 지붕 뚫어
+                                온실효과 만드는 우리 실험
+                                Trying to take a snap, please no photos
+                                Look at me, look at me, yeah
+                                Bounce with me, bounce with me, yeah
+                                느낌은 놀며 버는 날라리
+                                But 전 세계 fan 다 L-O-V-E
+                                뿜빠이 13인분 페이
+                                충분히 배부름 일타백피
+                                SVT can't stop it
+                                지구본 채워라 내 발자취
+                                Malone처럼 free throw
+                                My team with the free smoke
+                                전세기 to 김포
+                                바다 위 calypso
+                                발이 닿는 대로 바로 나는 불티
+                                Hot 뜨거뜨거 hot, not 떡볶이
+                                할 수 있음 우리처럼 해보든지
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                Yo, yo, yo, yo
+                                겪어왔어 난 풍파
+                                우릴 막아봐 누가
+                                말했잖아 난 몬스터
+                                못 즐기면 몰락
+                                겁이 나면 뒤로 물러나 넌
+                                뛰어놀아, 우리 에너진 달러
+                                무대 위에선 아무도 못 말려
+                                난 날라리, 날라다님 whoo
+                                현재 상태 비행모드
+                                덤빈다면 내 대답은 "콜"
+                                어쩌고저쩌고 또 떠들썩해도
+                                태도는 꽂아둬 주머니에 손 (넌 손 빼)
+                                8:2 가르마 머리에 딱 대
+                                넘치는 침을 마이크에 칵 퉤 (퉤)
+                                18도쯤 짝다리 자세 짚은 채로
+                                겸손하게 들어 박수갈채
+                                Malone처럼 free throw
+                                My team with the free smoke
+                                전세기 to 김포
+                                바다 위 calypso
+                                발이 닿는 대로 바로 나는 불티
+                                Hot 뜨거뜨거 hot, not 떡볶이
+                                할 수 있음 우리처럼 해보든지
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                어림없지, 난 LALALI
+                                Yo, yo, yo, yo
+                                우린 하고 싶은 건 모두 다 하지
+                                Yo, yo, yo, yo
+                                약 오르지? 우린 눈엣가시
+                                Yo, yo, yo, yo
+                                우린 하고 싶은 건 모두 다 하지
+                                Yo, yo, yo, yo
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                어림없지, 난 LALALI
+                                날라리 LALALI
+                                어림없지, 난 LALALI
+                                어림없지, 난 LALALI
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="cheers" data-genre="energy">
+                    <img class="song-image" src="assets/covers/Sector17.jpg" alt="Sector 17 album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>CHEERS</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">09</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-sector-17">Sector 17</span>
+                        <span>3:02</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Cheers">
+                        <source src="assets/audio/cheers.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Sector 17</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2022</dd>
+                                <dt>Thời lượng</dt><dd>3:02</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                피아노 위에 난 뭔가를 뱉지 (뱉지)
+                                Kick, snare 없어도 리듬은 freaky (freaky)
+                                Everybody come with me, 분위기 shake it (ayy)
+                                우린 지하 방에서 건물을 올리지, aw
+                                우린 알지, 느낌적인 느낌, aw
+                                Brr, brr 규칙 따윈 break it, aw
+                                Aw, we can change up 모두 다 바꿔
+                                La la la la la la la la la la la
+                                머릿수 많아서 밥값은 어쩌냐 했어
+                                They don't know, they don't know, they don't know
+                                나도 모르겠어, 어디까지 올라갈지
+                                모두 다 하늘 위로 손 들어
+                                At the party 잔에 cheers
+                                At the party 잔에 cheers
+                                At the party 잔에
+                                Cheers, cheers, cheers, cheers, cheers, cheers
+                                At the party 나는 피아노 위에 난 뭔가를 뱉지 (뱉지)
+                                Kick, snare 없어도 리듬은 freaky (freaky)
+                                Everybody come with me, 분위기 shake it (ayy)
+                                우린 지하 방에서 건물을 올리지, aw
+                                Yeah, yeah, 808 bass out shit
+                                Yeah, yeah 리듬은 no problem i'm groovin'
+                                Yeah, yeah, white supercar 바퀴 160 bpm 속도 좀 보라고
+                                Started from 두 평, 양옆에는 열두 명, 고속도로 달려
+                                전 구역 하이패스여 ayy, ayy, ayy, ayy
+                                아무도 못 따라 해 ayy, ayy, ayy, ayy
+                                이젠 우릴 따라 해
+                                모두가 우릴 보고 망할 거라고 했어
+                                They don't know, they don't know, they don't know
+                                나도 모르겠어 어디까지 올라갈지
+                                모두 다 하늘 위로 손 들어
+                                At the party 잔에 cheers
+                                At the party 잔에 cheers
+                                At the party 잔에
+                                Cheers, cheers, cheers, cheers, cheers, cheers
+                                At the party 나는 피아노 위에 난 뭔가를 뱉지 (뱉지)
+                                Kick, snare 없어도 리듬은 freaky (freaky)
+                                Everybody come with me, 분위기 shake it (ayy)
+                                우린 지하 방에서 건물을 올리지, aw
+                                모두 따라 해, 손들어, cheers, uh
+                                모두 따라 해, 각자 위치에서
+                                모두 따라 해, 손들어, cheers, uh
+                                모두 따라 해, 각자 위치에서
+                                우린 우리가 마음에 들어? I don't give a fuck, bro
+                                불어나는 자릿수 쏟아지는 폭포
+                                신나 말을 막 뱉어 살짝 수위 조절
+                                우릴 따라 춤을 춰, 엉덩이 팡팡
+                                Ayy
+                                Yeah, yeah, 피아노 위에 난 뭔가를 뱉지 (뱉지)
+                                Kick, snare 없어도 리듬은 freaky (freaky)
+                                Everybody come with me 분위기 shake it (ayy)
+                                우린 지하 방에서 건물을 올리지
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="jungle" data-genre="energy">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Jungle</h3>
+                            <p class="artist">S.COUPS</p>
+                        </div>
+                        <span class="song-number">10</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>2:34</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Jungle">
+                        <source src="assets/audio/jungle.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>S.COUPS</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>2:34</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                패, 패, 패, 헛소리 음소거 맴매해
+                                Fact, fact, fact, 밑바닥 또 윗공기 check해
+                                Game, game, game, 십년째 폼 오른 삼세대
+                                내 본업을 쫓아, 불 뿜어 공장
+                                창작이 솟아, 세계 방방곡곡 깃발 꽂아
+                                I got to move, 썩어 고였어 물, 증발시켜 또 지폈어 불
+                                터지는 숏폼, 짧아진 송폼, 자극해 도파민 태워 혈류
+                                I don't need a friend, 주고받고 딱 질색, uh
+                                I don't need respect, 다르지 너와 내 인생, whoa
+                                I need fans, 있음 눈 돌아, 딱 좋네, uh
+                                I need love, 강산이 변해도 안 변해, uh
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                패, 패, 패, 헛소리 음소거 맴매해
+                                Fact, fact, fact, 밑바닥 또 윗공기 check해
+                                Game, game, game, 십년째 폼 오른 삼세대
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                Game, game, game, 십년째 폼 오른 삼세대
+                                개소린 계속
+                                (Uh) 어떻게 잊겠어? 망해라 했던 놈들에게서
+                                (Uh) 자리를 뺏어, (uh) 앉아야겠어
+                                (Uh) 하는 짓들 애석하게도 매번 불쌍하게 됐어
+                                I don't need a friend, 주고받고 딱 질색, uh
+                                I don't need respect, 다르지 너와 내 인생, whoa
+                                I need fans, 있음 눈 돌아, 딱 좋네, uh
+                                I need love, 강산이 변해도 안 변해, uh
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                패, 패, 패, 헛소리 음소거 맴매해
+                                Fact, fact, fact, 밑바닥 또 윗공기 check해
+                                Game, game, game, 십년째 폼 오른 삼세대
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                Game, game, game, 십년째 폼 오른 삼세대
+                                Fact, fact, fact, 이 바닥 산증인 날 check, check
+                                Game, game, game, 십년째 폼 오른 삼세대
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="pretty-woman" data-genre="energy">
+                    <img class="song-image" src="assets/covers/HypeVibes.jpg" alt="Hype Vibes album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>5, 4, 3 (Pretty Woman)</h3>
+                            <p class="artist">CXM</p>
+                        </div>
+                        <span class="song-number">11</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-hype-vibes">Hype Vibes</span>
+                        <span>2:46</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Pretty Woman">
+                        <source src="assets/audio/5,%204,%203%20(Pretty%20woman).mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>CXM</dd>
+                                <dt>Album</dt><dd>Hype Vibes</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>2:46</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                You make me heat up, trip up, act up
+                                What’d you do (Pretty woman)
+                                You walk that walk, bad thoughts, jaw drop
+                                Can’t keep my cool (Pretty woman)
+
+                                Every Sunday baby
+                                I’m trynna sin with you
+                                My goddess, I’ve been prayin’
+                                I’m breakin’ all the rules
+
+                                Pretty woman
+                                Rollin’ up my street
+                                Yeah she on fire
+                                So spicy 5, 4, 3, let’s go
+
+                                Pretty woman (I got you baby)
+                                (For you)
+                                Pretty woman (I got you baby)
+                                (Oh what you gonna do)
+                                Pretty woman Pretty woman Pretty woman
+                                (I got you baby)
+                                (Oh what you gonna do)
+
+                                As a matter of fact, I know I’m really her
+                                But if anything, I’m (Pretty)
+                                If we talking looks I’m killing everything
+                                Hot commodity to give it up It’s wedding rings
+
+                                Not to boast, I’m super bad Got my own bag
+                                Beauties in the eye of beholder,
+                                but I’m sum’ to brag on
+                                So done, da, da, my lipstick 예뻐
+                                From carrying this weight,
+                                I almost broke my backbone
+
+                                People down I’m up they keep trolling
+                                In and out my soul I’m so (Pretty)
+                                How could anybody hate I be’s the block
+                                Subject to pretty, but they thinking I’m not?
+
+                                And they still watch
+                                Miss Ladybug connected the dots
+                                Believe me, they be hiding
+                                But they throwing them rocks
+
+                                Looking presidential should be in Oval
+                                Korea to US my money bicoastal
+                                With bad bitties sharing my plate I’m not greedy
+                                Girls, girls, we run the world, I’m so
+
+                                Pretty woman
+                                Rollin’ up my street
+                                Yeah she on fire (Oh, yes I am)
+                                So spicy 5, 4, 3, let’s go
+
+                                Pretty woman (I got you baby)
+                                (For you)
+                                Pretty woman (I got you baby)
+                                (Oh what you gonna do)
+                                Pretty woman Pretty woman Pretty woman
+                                (I got you baby)
+                                (Oh what you gonna do)
+
+                                I know you like it spicy
+                                Got that five-star plate so icy
+                                Twist it up keep it saucy
+                                Servin’ hot so hot so yes please
+
+                                Are you with it
+                                Come and ride it
+                                Take a sip Let it hit
+                                We gon’ waste no time
+
+                                With it
+                                Every night yeah
+                                We can ride nonstop
+                                We gon’ lose our minds
+
+                                Pretty woman (I got you baby)
+                                (For you)
+                                Pretty woman (I got you baby)
+                                (Oh what you gonna do)
+                                Pretty woman Pretty woman Pretty woman
+                                (I got you baby)
+                                (Oh what you gonna do)
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="gam3-bo1" data-genre="energy">
+                    <img class="song-image" src="assets/covers/YourChoice.jpg" alt="Your Choice album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>GAM3BO1</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">12</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-energy">Energy</span>
+                        <span class="tag-album-your-choice">Your Choice</span>
+                        <span>3:10</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Gam3 Bo1">
+                        <source src="assets/audio/gam3-bo1.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Your Choice</dd>
+                                <dt>Thể loại</dt><dd>Energy</dd>
+                                <dt>Năm phát hành</dt><dd>2021</dd>
+                                <dt>Thời lượng</dt><dd>3:10</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                I don't need new buddies, I don't need new buddies
+                                I don't need new buddies, I don't need new buddies
+                                I'm just a game boy
+                                Day ones are all I keep around me
+                                우리 집 현관부터
+                                05 서버까지가 내 동선
+                                내 캐릭터 멋져
+                                밖은 위험해도 보고 싶어
+                                그러니까 컴 켜
+                                Nobody can stop us
+                                24시 game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                Game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                아빠는 사주신 적 없어 게임기
+                                내 사촌 쌍둥이 형들 거 매일 빌려
+                                8-bit coins, I was chasing
+                                Now there are bitcoins
+                                I'll be mining until 2077
+                                이응 어 디귿 이 이응 야
+                                이제 막 도착
+                                기역 디귿 로그인 티키타카 말풍선
+                                이응 디귿 츄리닝 꾸겨 입고 방구석
+                                부터 너 있는 곳까지 마우스 클릭 한두 번
+                                마지막 스테이지까지 뛰어 옆에 딱 붙어
+                                잡아주고 키워주고 버스를 태워주고
+                                나는 역시 멋져
+                                우리 집 현관부터
+                                05 서버까지가 내 동선
+                                내 캐릭터 멋져
+                                밖은 위험해도 보고 싶어
+                                그러니까 컴 켜
+                                Nobody can stop us
+                                24시 game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                Game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                시대는 빠르게 변해 (휙휙휙)
+                                우리도 맞춰 변해 (적응해)
+                                Zooming to meetings
+                                Buy a couple NFTs
+                                뭐가 또 유행하는데?
+                                더블 클릭 iD 골뱅이 메일 점 컴 내 캐릭터
+                                히히키키 말풍선 이모티콘
+                                Mask off 하고선 숨 쉬고 뛰어
+                                마주 보고 티타임 필요 없어 기프티콘
+                                돈 돈 돈 don't worry
+                                곧 곧 곧 만날 거야 우리
+                                24시 열린 이곳에서 둘이 즐겨
+                                조급하지 말자 굳이
+                                우리 집 현관부터
+                                05 서버까지가 내 동선
+                                내 캐릭터 멋져
+                                밖은 위험해도 보고 싶어
+                                그러니까 컴 켜
+                                Nobody can stop us
+                                24시 game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                Game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                우리 집 현관부터
+                                05 서버까지가 내 동선
+                                내 캐릭터 멋져
+                                밖은 위험해도 보고 싶어
+                                그러니까 컴 켜
+                                Nobody can stop us
+                                24시 game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                Game game game game
+                                Game game game game
+                                Game game game game, game boy
+                                I don't need new buddies, I don't need new buddies
+                                I don't need new buddies, I don't need new buddies
+                                I don't need new buddies, I don't need new buddies
+                                I am just a game boy
+                                Day 1s are all I keep around me (around me)
+                                I don't need new buddies, I don't need new buddies
+                                I don't need new buddies, I don't need new buddies
+                                I don't need new buddies, I don't need new buddies
+                                I am just a game boy
+                                Day ones are all I keep around me
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="very-nice" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/Love&Letter.jpg" alt="Love & Letter album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Very Nice</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">13</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-love-and-letter">Love & Letter</span>
+                        <span>3:13</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Very Nice">
+                        <source src="assets/audio/very-nice.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Love & Letter</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2016</dd>
+                                <dt>Thời lượng</dt><dd>3:13</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                Four, tres, two, uno, uno, two
+                                아침엔 모닝콜 필수던 내가
+                                오늘은 번쩍 번쩍 눈이 떠지는가
+                                데이트 날이라 그런지
+                                어제 꿈도 좋은 꿈 꿨지
+                                새 신발을 신고
+                                현관문을 열고 나가면
+                                오늘 날씬 너를 많이 닮아
+                                너에게 가는 길은 꽃길이 되고
+                                보일 듯 말 듯한 니 맘 보인다면
+                                온몸이 간질간질 두근두근
+                                이 기분은 뭐야 어떡해
+                                아주 nice (oh, yeah, yeah)
+                                아주 nice (oh, yeah, yeah) 기분 기분 기분
+                                Nice
+                                아주 nice
+                                Four, tres, two
+                                뭐 하나 물어볼게
+                                꿈에서도 너가 둥둥 떠다닐 것 같애? (맞아)
+                                멋진 남자 되고파 fitness 끊은 것 같애? (맞아)
+                                연애가 첨이라 내가 긴장할 것 같애?
+                                너가 나의 모든 의문점에 대한 정답인 것 같애 (아)
+                                Ah 궁금한 게 있는데 어떻게 그리 예뻐
+                                신호등만 건너면 맛있는 가게 있어 (가자)
+                                오늘 날씬 너를 많이 닮아
+                                너에게 가는 길은 꽃길이 되고
+                                보일 듯 말 듯한 니 맘 보인다면
+                                온몸이 간질간질 두근두근
+                                이 기분은 뭐야 어떡해 뭐야 어떡해
+                                아주 nice (oh, yeah, yeah)
+                                아주 nice (oh, yeah, yeah) 기분 기분 기분
+                                Nice
+                                아주 nice
+                                어떤 사람은 말하죠
+                                연애는 연앨 뿐이라고
+                                그걸로 끝이라고
+                                그렇다면 시작점이 끝이 될 수 있게
+                                너로 시작해 나로 끝낼 수 있게
+                                맞잡은 두 손에 원처럼 (우린 끝이 없네)
+                                지금 상황 forever
+                                우리 둘이 forever
+                                첫사랑은 안 이뤄진단 말은 믿지 않기로 해요
+                                익숙함에 속아
+                                잃지 않았으면 해 서로가
+                                우리라는 말이 지켜질 수 있게
+                                진지한데 뜬금없지만
+                                뜬금없지만 whoa 오늘 난 말야
+                                아주 nice (oh, yeah, yeah)
+                                아주 nice (oh, yeah, yeah) 기분 기분 기분
+                                Nice
+                                아주 nice
+                                오늘 하루도 아주 즐거웠어요
+                                다음 데이트도 빨리 했음 좋겠어요
+                                집 데려다 주는 길이 너무도 짧아요
+                                내일 이 시간에 또 만나요
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="pretty-u" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/Love&Letter.jpg" alt="Love & Letter album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Pretty U</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">14</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-love-and-letter">Love & Letter</span>
+                        <span>3:28</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Pretty U">
+                        <source src="assets/audio/pretty-u.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Love & Letter</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2016</dd>
+                                <dt>Thời lượng</dt><dd>3:28</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                SEVENTEEN yup
+                                할 말이 많은데
+                                정리가 잘 안돼
+                                도와줘 SOS
+                                하나 둘 셋 넷
+                                어떤 표현법을 써야만 내 맘이 전해질까?
+                                마음을 꺼내서 너에게 복사해
+                                붙여야 하는 건가?
+                                어느 멋진 날에
+                                나에게 짠 하고 나타나선
+                                내 맘을 취하고 시선을 빼앗고 넌 욕심쟁이
+                                내가 하고 싶었던 말은
+                                Don't take this the wrong way
+                                But 너 말곤 안 보여
+                                You're so ice, ice baby
+                                At the same time 넌 날 녹여
+                                Just can't get enough
+                                날 너에게 숨김없이 보여 주고 싶어 oh
+                                우린 서로를 선택했고
+                                나노 단위로 집중해
+                                널 볼 때 난 숨이 체할 것 같아
+                                평소엔 안 그러는데
+                                예쁜 말
+                                모두 모아서 따다 주고 싶은데
+                                너 너 너 너 앞에 서면 자꾸 들어가는 말
+                                새벽에 물을 마시면서
+                                혼자 다짐해 나는 너에게
+                                턱 끝까지 차올랐던 그 말을
+                                내일 꼭 하겠어
+                                "너 예쁘다"
+                                감기에는 약 (약)
+                                배고프면 밥
+                                너에는 나
+                                처럼 사전에 널 찾으면
+                                나로 정의됐음 좋겠단 말이야 (좋겠단 말이야)
+                                근데 오늘은 대체 어떻게 해야 돼?
+                                인터넷에다 물어볼까?
+                                어떤 옷, 또 어떤 곳
+                                공부를 이렇게나 해 볼 걸 hey, huh
+                                우린 서로를 선택했고
+                                나노 단위로 집중해
+                                널 볼 때 난 숨이 체할 것만 같아
+                                평소엔 안 그러는데
+                                예쁜 말
+                                모두 모아서 따다 주고 싶은데
+                                너 너 너 너 앞에 서면 자꾸 들어가는 말
+                                새벽에 물을 마시면서
+                                혼자 다짐해 나는 너에게 (너에게)
+                                턱 끝까지 차올랐던 그 말을
+                                내일 꼭 하겠어
+                                "너 예쁘다"
+                                I can't take it no more
+                                할 말은 있는데
+                                I can't take it no more
+                                지금 하려고 해
+                                I can't take it no more
+                                편지를 쓰려다가
+                                I can't take it no more
+                                못 참겠어
+                                Baby, you're my lady
+                                너의 마음속을 달려가는 중인데
+                                Baby 이제 거의 다 왔어
+                                새벽에 물을 마시면서
+                                혼자 다짐해 나는 너에게
+                                영화처럼 달콤하고 예쁜 그 말
+                                몇 날 며칠 밤새 연습 했던 그 말
+                                내일은 꼭 두 주먹을 꽉 쥐고
+                                말해 주고 싶어
+                                "너 예쁘다"
+                                Does she love me?
+                                Does she love me not?
+                                하루 종일 세고 있어 꽃잎만
+                                Does she love me?
+                                Does she love me not?
+                                꽃잎은 내게 어떤 답을 전해줄까?
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="adore-u" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/17carat.jpg" alt="17 Carat album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Adore U</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">15</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-17-carat">17 Carat</span>
+                        <span>3:07</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Adore U">
+                        <source src="assets/audio/adore-u.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>17 Carat</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2015</dd>
+                                <dt>Thời lượng</dt><dd>3:07</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                Ayo ayo
+                                Seventeen Yob! You Know What?
+                                요즘말야 내가말야 생각이 많아
+                                요즘말야 너에게 말야 할 말이 많아 (요즘말야)
+
+                                내가 좀 이상해 말수가 적어져
+                                친구들이 다 걱정해 (요즘말야)
+                                네 앞에만 서면 심장이 뛰어서
+                                행동이 서툴러서 미안해
+
+                                아직도 조절이 안돼
+                                나 갖고 놀지 좀 말래
+                                왜 자꾸 front하는건데
+                                모르겠다 모르겠다 어떻게든 되겠지
+
+                                그니까 내 말은 너를 다 알고 싶어
+                                너를 노래해 U Hoo 너를 노래해 U Hoo
+                                입술이 말라도 할말은 해야겠어 Baby
+                                아껴 널 아껴 널 현기증 날 정도로
+
+                                (아낀다) 요즘말야 내가말야 (요즘말야)
+                                (아낀다) 요즘말야 내가말야 (요즘, 요즘말야)
+
+                                어쩌다가 눈이 부시는가
+                                이기적인 외모 겸손한 성품을 봐
+                                여기 감히 어디라고 농이 아냐
+                                너에 매력에 대한 사실을 고한다 Oh
+                                날 보고 웃는 게 좋아선지
+                                아니면 그냥 우스워 보이는 건지 ho
+
+                                Yeh 지금 자릴 찾고 있다면
+                                Yeh 내 옆자리가 좋아 보여
+                                Yeh 너에게 관심 많어
+                                신발 사이즈 까지도 Oh Oh
+
+                                아 지금 너 땜에 불이나
+                                나를 식히는 건 무리야
+                                아 지금 너 땜에 불이나
+                                모르겠다 모르겠다 어떻게든 되겠지
+
+                                그니까 내 말은 너를 다 알고 싶어
+                                너를 노래해 U Hoo 너를 노래해 U Hoo
+                                입술이 말라도 할말은 해야겠어 Baby
+                                아껴 널 아껴 널 현기증 날 정도로
+
+                                (아낀다) 요즘말야 내가말야 (요즘말야)
+                                (아낀다) 요즘말야 내가말야 (요즘, 요즘말야)
+
+                                너 여기 기대도 돼
+                                너의 아픔 나로 덮어도 돼
+
+                                네 속마음 불어
+                                눈치채긴 역부족
+                                Can’t fake it no more
+                                끌어올려 속도
+                                튕기는 건 이쯤에서 끝내고
+                                이제 나도 한번 불러보자
+
+                                Baby You’re My Angel~ 너를 다 알고 싶어
+                                너를 노래해 U Hoo 너를 노래해 U Hoo
+                                입술이 말라도 할말은 해야겠어 Baby
+                                아껴 널 아껴 널 현기증 날 정도로
+
+                                (아낀다) 요즘말야 내가말야 (요즘말야)
+                                (아낀다) 요즘말야 내가말야 (요즘, 요즘말야)
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="god-of-music" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/SeventeenthHeaven.jpg" alt="Seventeenth Heaven album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>God of music</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">16</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-seventeenth-heaven">Seventeenth Heaven</span>
+                        <span>3:26</span>
+                    </div>
+                    <audio controls preload="none" aria-label="God of music">
+                        <source src="assets/audio/god-of-music.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Seventeenth Heaven</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2023</dd>
+                                <dt>Thời lượng</dt><dd>3:26</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                세상에 음악의 신이 있다면
+                                고맙다고 안아주고 싶어
+
+                                전 세계 공통의 Language
+                                자음과 모음이 달라도
+                                상관없는 건 Music
+                                말이 안 통해도 음악이 있다면
+                                우리는 지금부터는 아주 친한 친구
+
+                                너와 내가 모르는 사이여도
+                                춤출 수 있어
+                                We can mix it up right
+                                Sugar and spice
+                                Brass sound and guitar
+
+                                네 글자면 다 내 이름이래
+                                쿵치팍치 또한 내 이름인가
+                                이것 또한 나를 위한 소린가
+                                Kick snare
+                                Drum bass
+                                Piano
+                                Bassline
+
+                                무엇이 우리의 행복인가
+                                뭐 있나 춤을 춰 노래하자
+                                이것이 우리의 행복이다
+                                다시 한번 더 Hey
+
+                                음악은 우리의 숨이니까
+                                위험하지 않아 계속 들이키자
+                                Everybody 귀를 기울여 보자
+
+                                세상에 음악의 신이 있다면
+                                이건 당신께 주는 메시지
+                                음정 하나하나 모아보자 음-
+                                춤춰 노래해 기분이 끝내주네
+
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                행복은 바로 지금이야
+
+                                생각해 봐 우리는 소음마저 음악이야
+                                저마다의 쿵짝 맞춰가며 살아가
+                                개미의 발소리마저도 Harmony
+
+                                무엇이 우리의 행복인가
+                                뭐 있나 춤을 춰 노래하자
+                                이것이 우리의 행복이다
+                                다시 한번 더 Hey
+
+                                음악은 우리의 숨이니까
+                                위험하지 않아 계속 들이키자
+                                Everybody 귀를 기울여 보자
+
+                                세상에 음악의 신이 있다면
+                                이건 당신께 주는 메시지
+                                음정 하나하나 모아보자 음-
+                                춤춰 노래해 기분이 끝내주네
+
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                음악의 신이 있다면
+
+                                SEVENTEEN to the world
+                                전 세계 다 합창
+
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                쿵 치 팍 치 쿵 쿵 치 팍 치 예
+                                음악의 신이 있다면
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="99.9%" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>99.9%</h3>
+                            <p class="artist">WONWOO</p>
+                        </div>
+                        <span class="song-number">17</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>3:06</span>
+                    </div>
+                    <audio controls preload="none" aria-label="99.9%">
+                        <source src="assets/audio/99.9%25.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>WONWOO</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>3:06</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                깨달았을 땐 이미 99.9%
+                                내 마음은 이미 너의 색으로 물들어 있어
+                                하지만 마지막 0.1%가 부족해, 아직 미완성이야
+
+                                그런데 있잖아
+                                이게 사랑이라면
+                                네가 듣고 장난스럽게 웃으려나
+                                그치만 내 머릿속의 계산식은
+                                이미 답을 아는 것만 같아
+
+                                99.9%만큼 내가 너를 좋아하는 거 같아
+                                0.1%만 다가와 준다면
+                                그것만으로도 완벽할 텐데
+
+                                “내가 그렇게나 특별해?”라며
+                                너는 분명 맘을 숨기고서 웃겠지만
+                                내 마음만은 100% 정도로
+                                확신 있으니 걱정은 없어
+
+                                그래서 말야
+                                이게 사랑이라면
+                                네가 듣고 농담으로 받아치려나
+                                그치만 내 머릿속의 계산식은
+                                이미 답을 아는 것만 같아
+
+                                99.9%만큼 내가 너를 좋아하는 거 같아
+                                0.1%만 다가와 준다면
+                                그것만으로도 완벽할 텐데
+
+                                (99.9)
+                                흔들리지 않는 마음
+                                (99.9)
+                                거짓말이 아니야
+                                (99.9)
+                                너의 대답이
+                                Yes여도 No여도 괜찮아
+
+                                나의 사랑은
+                                변하지 않는 거니까
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="fighting" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/SecondWind.jpg" alt="Second Wind album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Fighting</h3>
+                            <p class="artist">BSS</p>
+                        </div>
+                        <span class="song-number">18</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-second-wind">Second Wind</span>
+                        <span>3:25</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Fighting">
+                        <source src="assets/audio/fighting.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>BSS</dd>
+                                <dt>Album</dt><dd>Second Wind</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2023</dd>
+                                <dt>Thời lượng</dt><dd>3:25</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                파이팅 해야지
+                                파이팅
+                                아뿔싸 일어나야지 아침인데
+                                눈 감았다 뜨니 해가 중천인데
+                                아침밥은 pass 십분 더 자야 돼, oh-oh-oh
+                                Take-out coffee로 (아메, 아메, 아메, 아메)
+                                Story 속에 (친구들은 다 왜?)
+                                잘나 보여 (왜? 나-나-나만 왜?)
+                                또, 또, 또, 또 왜? 아등바등 또 왜?
+                                이리저리 치여 왜? (I구, I구, I구, I구)
+                                우린 다 이어폰 꽂은 zombie
+                                필요해 모두 다 텐션 up pumpin'
+                                힘을 좀 내어보자
+                                우린 여러분의 부석순
+                                반복되는 하루에
+                                시작이 되는 이 노래
+                                네 옆에서 불러주겠어
+                                힘내야지, 뭐, 어쩌겠어
+                                파이팅 해야지, 파이팅 해야지
+                                Don't give it up, never give it up, yeah
+                                파이팅 해야지, 파이팅 해야지
+                                우린 부석순, ah, 파이팅 해야지
+                                Na-na-na-na-na-na-na
+                                Na-na-na-na-na-na-na
+                                Na-na-na-na-na-na-na
+                                Come on, ah, come on
+                                Story 속에 (친구들은 다 왜?)
+                                잘나 보여 (왜? 나-나-나만 왜?)
+                                또, 또, 또, 또 왜? 아등바등 또 왜?
+                                이리저리 치여 왜? (I구, I구, I구, I구)
+                                우린 다 이어폰 꽂은 zombie
+                                필요해 모두 다 텐션 up pumpin'
+                                (Oh, yeah) 힘을 좀 내어보자
+                                우린 여러분의 부석순
+                                반복되는 하루에
+                                시작이 되는 이 노래
+                                네 옆에서 불러주겠어
+                                힘내야지, 뭐, 어쩌겠어
+                                파이팅 해야지, 파이팅 해야지
+                                Don't give it up, never give it up, yeah
+                                파이팅 해야지, 파이팅 해야지
+                                Okay
+                                모닝커피는 디카페인 일찍 일어나니 기분 뭣 같지
+                                철없이 부재중 전화 제끼고 dance with my laziness (okay)
+                                굽은 등, 팔, 다리 전부 다 펴니, ooh, I feel like I'm seventeen (let's go)
+                                일원도 보탬 안 되는 불행과 같이 살기에는 내 시간이 너무 아깝지, man
+                                , unfortune is unnecessary
+                                (힘을 내) 알다시피 인생은 (힘을 내) 원래 거지 같애 (힘을 내), 그러니 조금만 힘을 내
+                                (힘을 내) 구겨진 인생을 (힘을 내) 연주하는 우린 비운의 베토벤
+                                (힘을 내) 차분히 다음 악장을 연주해 (힘을 내), we got plenty more pages left to play
+                                올라갔다 내려가는 주식같이
+                                알다가도 모르겠는 인생 뭣 같지
+                                한 템포 쉬고 물 한 모금 마시기
+                                자, 여기 있어 비타민 A-B-C
+                                반복되는 하루에
+                                시작이 되는 이 노래
+                                네 옆에서 불러주겠어
+                                힘내야지, 뭐, 어쩌겠어
+                                파이팅 해야지, 파이팅 해야지
+                                Don't give it up, never give it up, yeah (yeah, yeah, yeah, yeah-yeah)
+                                파이팅 해야지, 파이팅 해야지
+                                우린 부석순, ah, 파이팅 해야지, ah, 파이팅 해야지
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="just-do-it" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/JustDoIt.jpg" alt="Just Do It album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Just do it</h3>
+                            <p class="artist">BSS</p>
+                        </div>
+                        <span class="song-number">19</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-just-do-it">Just Do It</span>
+                        <span>3:22</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Just Do It">
+                        <source src="assets/audio/just-do-it.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>BSS</dd>
+                                <dt>Album</dt><dd>Just Do It</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2018</dd>
+                                <dt>Thời lượng</dt><dd>3:22</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                Ladies and gentlemen
+                                They call us Boo Seok Soon
+                                Let’s go
+                                뭘 좀 아는 놈들이
+                                뭘 좀 알려주려 해
+                                이게 뭔가 싶을 걸
+                                Ueueo
+
+                                근심걱정 가득 찬
+                                세상살이 걷어차 걷어차 걷어차 차 차 차
+
+                                내 스타일로
+                                날 Follow
+                                거기 두 줄로 갈러
+                                너희 마음 다 알아
+                                손을 뻗어서 Hello
+                                하기 힘든 건 내일 해
+                                그냥 해 달라 해 다음에 하면 돼 Woo
+                                한번 사는 인생 멋지게 살자 응 응
+
+                                거리를 거니는 사람들 속에 너를 숨기지마
+                                이제 어떻게 해야 하는지
+                                눈 똑바로 뜨고 우릴 지켜보면 돼
+
+                                한다면 하는 놈 그게 나
+                                싫은 건 싫다고 말할 줄도
+                                알아야지 니 맘대로
+                                하고 싶은 건 거침없이 다 해
+
+                                거침없이 난 걸어가지 Yeah
+                                거침없이 난 달려가지 Yeah
+                                거침없이 난 날아가지 Yeah
+                                거침없이 더 거침없이 Yeah
+
+                                자자자 2절은 더 빡세게 간다
+
+                                난 빽도 없이 직진
+                                후라이드 양념 치킨
+                                고민고민 하지 않지
+                                우유부단하지 않지 Ho
+                                전국각지에서 모인
+                                놈들이 또 세상 흔드는 중임 Ho ho
+                                우리의 재능을 기부 기부 기부 Ho
+
+                                막힘없이 나는 Go
+                                굳이 설명 안 해도
+                                뭐든지 내 맘대로 Ooh ooh yeah
+                                난 거침없이 걸어가지
+                                거침없이 달려가지
+                                거침없이 날아가지
+                                Get it get it get it ho
+
+                                거리를 거니는 사람들 속에 너를 숨기지마
+                                이제 어떻게 해야 하는지
+                                눈 똑바로 뜨고 우릴 지켜보면 돼
+
+                                한다면 하는 놈 그게 나
+                                싫은 건 싫다고 말할 줄도
+                                알아야지 니 맘대로
+                                하고 싶은 건 거침없이 다 해
+
+                                거침없이 난 걸어가지 Yeah
+                                거침없이 난 달려가지 Yeah
+                                거침없이 난 날아가지 Yeah
+                                거침없이 더 거침없이 Yeah
+
+                                고개를 들어봐 하늘은 파란데
+                                맘을 내려놔 좀 더 비워봐
+                                세상을 크게 봐
+
+                                거침없이 걸어가지
+                                [도/승] 거침없이 걸어가지
+                                거침없이 걸어가지
+                                [도/승] 거침없이 걸어가지
+
+                                뭐해 안 하고?
+
+                                한다면 하는 놈 그게 나
+                                싫은 건 싫다고 말할 줄도
+                                알아야지 니 맘대로
+                                하고 싶은 건 거침없이 다 해
+
+                                거침없이 난 걸어가지 Yeah
+                                거침없이 난 달려가지 Yeah
+                                거침없이 난 날아가지 Yeah
+                                거침없이 더 거침없이 Yeah
+
+                                거침없이
+                                거침없이
+                                거침없이
+                                거침없이 더 거침없이 Yeah
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="snap-shoot" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/AnOde.jpg" alt="An Ode album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Snap Shoot</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">20</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-an-ode">An Ode</span>
+                        <span>2:56</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Snap Shoot">
+                        <source src="assets/audio/snap-shoot.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>An Ode</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2019</dd>
+                                <dt>Thời lượng</dt><dd>2:56</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                La-la-la, la, la-la, la-la, la-la
+                                La-la-la, la, la-la, la-la, la-la
+                                Yeah, 지루한 일상의 속박 (속박)
+                                도망치자, 우리 둘이서, so far (so far)
+                                흔들어, 우리 둘이 dance, dance, 손바닥을 clap, clap
+                                기분 좋은 날 기억하자, 사진 속에 담아
+                                너 in viewfinder, 초점을 네게로
+                                맞추는 방법이 사랑의 tutorial
+                                Ah, 이렇게 하는 거구나?
+                                Ah, three, two, one, shoot
+                                Snap shoot, camera lens, uh, pointing at you
+                                너의 움직임 따라 찰칵대는 중
+                                Every day에 새로움을 이끌어 내
+                                이 순간을 너의 빛으로 그려내, yeah
+                                Snap shoot, 너를 (shoot)
+                                Snap shoot, 나를 (shoot)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간을 담아
+                                Snap shoot, snap shoot (찰칵)
+                                Snap shoot, snap shoot (찰칵)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간에 shoot
+                                알잖아, 어차피 쉬운 일은 없지만서도
+                                난 네가 있어서, 모두 다 괜찮아
+                                사랑은 내게 다른 게 아니고
+                                사진 속, 우리의 웃음이 다야
+                                너 in viewfinder, 초점은 auto
+                                자연스러운 움직임 따라 널 따라가
+                                Ah, 이런 기분이구나?
+                                Ah, three, two, one, shoot
+                                Snap shoot, 그 웃음 담아내고파
+                                너의 모습 그대로 셔터 눌러, 다시 필름을 감아
+                                사진 속, 그 어떤 멋을 내봐도, 너의 미소
+                                한 장에 내 인생을 그대로 shoot
+                                Snap shoot, 너를 (shoot)
+                                Snap shoot, 나를 (shoot)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간을 담아
+                                Snap shoot, snap shoot (찰칵)
+                                Snap shoot, snap shoot (찰칵)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간에 shoot (maybe love)
+                                Come on, baby (baby, love)
+                                넌 내게, baby, 최고의 선물 (baby, love)
+                                Love, love, snap shoot (love, love, love, love)
+                                Come on, baby (ooh)
+                                넌 내게, baby, 최고로 소중 (소중한, ooh-ooh)
+                                Love, love, snap shoot
+                                저녁 시간, 배가 고플 때
+                                나와 함께 밥을 먹어줄
+                                All I need is you, baby
+                                완벽보다 완벽한 피사체
+                                Snap shoot, 너를 (shoot)
+                                Snap shoot, 나를 (shoot)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간을 담아
+                                Snap shoot, snap shoot (찰칵)
+                                Snap shoot, snap shoot (찰칵)
+                                네 옆엔 내가 있고, 너는 내 옆에 있는
+                                지금 이 순간에 shoot
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="shining-star" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Shining Star</h3>
+                            <p class="artist">VERNON</p>
+                        </div>
+                        <span class="song-number">21</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>3:22</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Shining Star">
+                        <source src="assets/audio/shining-star.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>VERNON</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>3:22</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                고민 없이 반복된 너의 하루 끝
+                                조명이 널 훔쳐 갈 때
+                                네모난 눈동자 속 목적진 없어
+                                습관처럼 내려갈 뿐인걸
+                                말해줘, 너의 버릇 (oh)
+                                늘 눈치껏 숨 쉬는 것도 (oh)
+                                뒤돌아 달려 나가, 쟤넨 아무것도 몰라
+                                검은 도시 사이로
+                                Shining star, 너는 내 시리우스
+                                You're my shooting star on radio star
+                                도시 불빛 아래 속지 마
+                                Time is running out, 넌 lucky strike
+                                우표 없이 부쳐준 너의 편지를
+                                나는 밤을 새워 읽고 있어
+                                언제나 흐릿했던 마지막 줄이
+                                조금 진하게 보이고 있는걸
+                                꺼내줘 너의 소원 (oh)
+                                늘 눈치껏 숨기는 것도 (oh)
+                                뒤돌아 달려 나가, 쟤넨 아무것도 몰라
+                                검은 도시 사이로
+                                Shining star, 너는 내 시리우스 (my 시리우스)
+                                You're my shooting star on radio star
+                                도시 불빛 아래 속지 마
+                                Time is running out, 넌 lucky strike
+                                검은 도시 사이로 숨을 곳은 없어
+                                Oh-ooh-whoa, oh-ooh-whoa
+                                밤이 몸을 풀 때쯤 넌 달려야 해
+                                Oh-ooh-whoa
+                                사람들 속에서 헤엄쳐
+                                두 발이 닿지 않는다면 날아
+                                잠들지 못할 때는 빛나줘
+                                기억해, 넌 넘어져도 shooting star
+                                (넘어져도 shooting star)
+                                전깃줄 위로 건물 옥상 위로
+                                깜빡이던 그대의 어제는 뒤로
+                                Into the sunlight, 기다리던 moonrise
+                                아침이 와도 넌 절대 녹지 마
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="cbz" data-genre="upbeat">
+                    <img class="song-image" src="assets/covers/Teleparty.jpg" alt="Teleparty album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>CBZ (Prime Time)</h3>
+                            <p class="artist">BSS</p>
+                        </div>
+                        <span class="song-number">22</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-upbeat">Upbeat</span>
+                        <span class="tag-album-teleparty">Teleparty</span>
+                        <span>2:34</span>
+                    </div>
+                    <audio controls preload="none" aria-label="CBZ (Prime Time)">
+                        <source src="assets/audio/cbz.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>BSS</dd>
+                                <dt>Album</dt><dd>Teleparty</dd>
+                                <dt>Thể loại</dt><dd>Upbeat</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>2:34</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                They call us 부석순
+                                Hey, hey, hey
+                                뭣도 아닌 일에 입이
+                                거칠어지는 평일
+                                할 일이 터져 마치
+                                뜨거운 팝콘 같지
+                                에라 모르겠다
+                                Everyday 사춘기야
+                                우린 젊기에
+                                해 뜨는 날이 오겠지
+                                청바지 (청바지)
+                                싹 다 갈아입고 나와
+                                청바지
+                                맘대로 해 아무렴 어때?
+                                어머니 잔소리 딱 하나 빼고 (hey)
+                                걱정을 왜 벌써 하니?
+                                행복은 부석순, 우리는 청바지라네 let's go
+                                Hey, hey
+                                행복은 부석순, 우리는 청바지라네
+                                왜 퇴근해도 내 phone은
+                                정상 영업 중인지
+                                불어나는 메시지
+                                잘못 눌러 확인하지
+                                에라 모르겠다
+                                Everyday 사춘기야
+                                오늘 드레스 코드는 청바지라네
+                                청바지 (청바지)
+                                싹 다 갈아입고 나와
+                                청바지
+                                맘대로 해 아무렴 어때?
+                                아버지 잔소리 딱 하나 빼고
+                                걱정을 왜 벌써 하니?
+                                행복은 부석순, 우리는 청바지라네 let's go
+                                청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청-청춘은 바로 지금
+                                청-청-청
+                                여보세요
+                                나의 맘에 청춘을 가득히 따라 주시오 (hey)
+                                한잔하세
+                                바로 지금을 담아
+                                행복은 부석순, 우리는 청바지라네
+                                청바지라네
+                                청바-청바-청바지라네
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="kidult" data-genre="healing">
+                    <img class="song-image" src="assets/covers/Henggarae.jpg" alt="Heng:garae album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Kidult</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">23</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-henggarae">Heng:garae</span>
+                        <span>3:13</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Kidult">
+                        <source src="assets/audio/kidult.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Heng:garae</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2020</dd>
+                                <dt>Thời lượng</dt><dd>3:13</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                맘속엔 어린아이가 있어
+                                오늘도 어려운 하루야
+                                반대로만 가는 너와 난 Oh
+                                좀처럼 좁혀지지 않아
+
+                                매일 더욱 더욱 더욱
+                                매일 더욱 내겐 Oh
+                                모든 것이 차갑지만 Oh
+                                네가 있어 외롭지 않아
+
+                                어린애 같은 난 여기 있는데
+                                어디에 숨어 버렸을까
+                                슬픔보다 찬란한 매일 너에게
+
+                                괜찮아 너의 세상은
+                                지금의 너 그대로
+                                소중하고 또 소중해서
+                                Stay here with me
+
+                                어른스럽게 웃어넘긴 뒤에
+                                어린애같이 울 때에도
+                                우린 참 닮았어 함께해
+                                너의 모습 그대로
+                                어른 아이처럼
+
+                                때론 시간을 낭비해봐도 좋아
+                                철이 없다고 할지라도
+                                나는 그런 너의 모습에서
+                                나를 발견해
+
+                                넘어지는 내일도 무섭지 않아
+                                우리 함께라 눈물이 두렵지 않아
+                                검게 덮혀진 이 세상 위로
+                                새하얀 마음을 덧칠해줘
+
+                                어린애 같은 난 여기 있는데
+                                어디에 숨어버렸을까
+                                슬픔보다 찬란한 매일 너에게
+
+                                괜찮아 너의 세상은
+                                지금의 너 그대로
+                                소중하고 또 소중해서
+                                Stay here with me
+
+                                어른스럽게 웃어넘긴 뒤에
+                                어린애같이 울 때에도
+                                우린 참 닮았어 함께해
+                                너의 모습 그대로
+                                어른 아이처럼
+
+                                Wo wuh wo wuh wo wuh wo wuh
+                                Wo wuh wo wuh wo wuh wo wuh
+                                Wo wuh wo wuh wo wuh wo wuh
+                                어른 아이처럼
+                                어른 아이처럼
+
+                                Wo wuh wo wuh wo wuh wo wuh
+                                Wo wuh wo wuh wo wuh wo wuh
+                                숨겨진 우리의 슬픔마저 사랑하자
+
+                                [승/도] 괜찮아 이 세상은
+                                지금의 우리 [승/도] 그대로
+                                소중하고 또 소중해서 (Yeah)
+                                Stay here with me (Stay here with me)
+
+                                훌쩍 커버린 모습으로
+                                아이처럼 살아갈 내일도
+                                우린 참 닮았어 함께해 (Yeah yeah yeah yeah)
+                                너의 모습 그대로
+                                어른 아이처럼
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="together" data-genre="healing">
+                    <img class="song-image" src="assets/covers/Henggarae.jpg" alt="Heng:garae album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Together</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">24</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-henggarae">Heng:garae</span>
+                        <span>4:05</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Together">
+                        <source src="assets/audio/together.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Heng:garae</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2020</dd>
+                                <dt>Thời lượng</dt><dd>4:05</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                오랜만에 만나는 친구들은 줄어들고
+                                하고픈 얘기들은 늘어나고
+                                각자의 고민을 꺼내고서
+                                나이를 하나둘씩 세어 가는 우리들은
+                                나를 꺼내어 보는 시간의 벽에 부딪혀
+                                자나 깨나 용기가 넘쳤던 우린
+                                눈앞이 어두워(어두워), 너무도 어두워(어두워)
+                                꺼내 볼래 마음의 나침반을 yeah, yeah
+                                흔들리는 나침반이 답답해도
+                                우리 함께 라면
+                                다 알지 못해도 다 알 수 있어요
+                                내 뜻대로 안 되는 하루하루가
+                                안개처럼 흐릿하지만
+                                수많은 길이 내 앞에 있어
+                                세상이 반대로 돌아가더라도
+                                우린 절대 길을 잃지 않고
+                                똑바로 걸어갈 거예요
+                                같이 가요
+                                Oh-oh, oh-whoa-whoa
+                                Oh-oh-whoa-oh-oh
+                                똑같은 오전과 똑같은 노을 지는 하루가
+                                예쁘지만 쳇바퀴를 도는 기분이 들어
+                                보기 좋은 청춘이란 이름을 알기에
+                                앞으로 더 걸어가기 좋기에
+                                아무렴 뭔들 못해라는 생각을 또 해보지만
+                                그게 그렇게 쉽지 않아서
+                                눈앞이 어두워(어두워), 너무도 어두워(어두워)
+                                꺼내 볼래 마음의 나침반을 yeah, yeah
+                                흔들리는 나침반이 답답해도
+                                우리 함께 라면
+                                다 알지 못해도 다 알 수 있어요
+                                내 뜻대로 안 되는 하루하루가
+                                안개처럼 흐릿하지만
+                                수많은 길이 내 앞에 있어
+                                세상이 반대로 돌아가더라도
+                                우린 절대 길을 잃지 않고
+                                똑바로 걸어갈 거예요
+                                같이 가요
+                                Oh, oh-whoa-oh-oh
+                                Oh, oh-whoa-oh-oh
+                                지나치는 이름 모를 사람들처럼 의미 없게
+                                지금 우리가 잊혀진다면 쓸쓸할 것 같아
+                                매일 속에 그 어느 날
+                                숨차게 지나가는 내일의 그 어느 날
+                                (세상이 반대로 돌아갈지라도)
+                                내 뜻대로 안 되는 하루하루가
+                                안개처럼 흐릿하지만
+                                수많은 길이 내 앞에 있어
+                                세상이 반대로 돌아가더라도
+                                우린 절대 길을 잃지 않고
+                                똑바로 걸어갈 거예요
+                                같이 가요
+                                Oh, oh-whoa-oh-oh
+                                Oh, oh-whoa-oh-oh
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="circles" data-genre="healing">
+                    <img class="song-image" src="assets/covers/Sector17.jpg" alt="Sector 17 album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Circles</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">25</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-sector-17">Sector 17</span>
+                        <span>4:00</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Circles">
+                        <source src="assets/audio/circles.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Sector 17</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2022</dd>
+                                <dt>Thời lượng</dt><dd>4:00</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                나는 어디로 걸어가는지
+                                무얼 찾아 이리 헤매이는지
+                                한껏 울고플 때 하늘 가까이로 가곤 해
+                                아무도 내 눈물 못 보게
+                                목소리도 나오지 않는
+                                많은 날을 숨 쉬고 있지만
+                                서로에게 건네어 나눈 마음의 소리로
+                                그날 위해 용기를 내서
+                                모두 함께 노래 부르자
+                                힘찬 노랫소리 슬픔 가려지도록
+                                괜찮을 거야 시계의 바늘처럼
+                                다시 돌고 돌아 제자리로 오겠지
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                                외로운 바람이 부는가 봐
+                                코끝이 차 여름날에도
+                                1년 지나가는 계절은
+                                아무것도 아니란 듯이
+                                목소리도 나오지 않는
+                                많은 날을 숨 쉬고 있지만
+                                서로에게 건네어 나눈 노래로
+                                그날 위해 용기를 내서 ooh-whoa-whoa
+                                모두 함께 노래 부르자
+                                힘찬 노랫소리 슬픔 가려지도록
+                                괜찮을 거야 시계의 바늘처럼
+                                다시 돌고 돌아 제자리로 오겠지
+                                기억해 언제나 우린 함께라는 걸
+                                변하지 않는 너의 손 놓지 않을게
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                                La-la-la, la-la, la-la-la-la-la-la-la
+                                La-la-la, la-la, la-la-la-la
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="campfire" data-genre="healing">
+                    <img class="song-image" src="assets/covers/TeenAge.jpg" alt="TEEN, AGE album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Campfire</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">26</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-teen-age">TEEN, AGE</span>
+                        <span>3:28</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Campfire">
+                        <source src="assets/audio/campfire.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>TEEN, AGE</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2017</dd>
+                                <dt>Thời lượng</dt><dd>3:28</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                너와 내가 함께 우리가
+                                같이 둘러앉아 서로를 바라볼까
+                                너를 닮은 날씨와 꽃길 위에 추억들 모두
+                                적은 쪽지를 앞으로 내서 서로에게 건네주면
+                                돼 보일 듯 말듯했던
+                                우리 속마음을 앞으로 더 쉽게
+                                알아볼 수 있을 거야
+                                서로의 눈빛 이젠 알잖아
+                                네 앞에서 쑥스러움뿐이던
+                                내가 어느 새 너와 눈 맞춰
+                                오늘따라 달도 가깝게 비치는
+                                밤하늘 밝게 비춘
+                                우리의 노랫소리, 우리의 웃음소리
+                                하나 둘씩 튀는 불씨 속에 보이는
+                                우리 추억 더 밝게 빛나고
+                                오늘이 지나가도
+                                함께 만든 이 노래 잊지 않았으면 해, 오
+                                내 옆에 있던 너, 네 옆에 있던 나
+                                서로를 만든 우리의 캠프파이어
+                                너는 내게, 나는 너에게
+                                뭐가 그리도 참 고마웠는지?
+                                잡은 손은 못 떼고 마주친 눈가에도 미소만
+                                늘어가니까, 시간은 빨리 가, 아쉬운 마음은 벌써
+                                나보다 눈치도 빠르지
+                                속도 모르고 시간은 흘러가지
+                                쉽진 않았지 너와 나 여기까지도
+                                오는 길 서로만 믿고 왔지
+                                금쪽같은 시간 금방 흘러가니까
+                                꽉 붙잡아 두고 싶어 너와 함께니까
+                                내 손엔 통기타와 타오르는 불꽃 앞에
+                                옛 얘기로 출발하는 추억의 기차
+                                밤하늘 밝게 비춘
+                                우리의 노랫소리, 우리의 웃음소리
+                                하나 둘씩 튀는 불씨 속에 보이는
+                                우리 추억 더 밝게 빛나고
+                                우리만은 시간에 쫓겨 잊지는 말아요
+                                얼마나 소중한지, 얼마나 고마운지
+                                내일 아침에 달빛이 꺼져도
+                                우리 맘은 꺼지지 않아요
+                                힘들고 너 지칠 때
+                                그댈 밝혀 줄게요, 환하게 웃어봐요
+                                서로의 힘이 될 수 있게 다 같이 불러봐요
+                                이 밤이 지나도
+                                힘들고 너 지칠 때
+                                그댈 밝혀 줄게요, 내 손을 놓지 마요
+                                내 옆에 있던 널, 네 옆에 있던 나
+                                서로를 밝힐 우리의 캠프파이어
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="hug" data-genre="healing">
+                    <img class="song-image" src="assets/covers/YouMadeMyDawn.jpg" alt="You Made My Yawn album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Hug</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">27</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-you-made-my-dawn">You Made My Dawn</span>
+                        <span>2:40</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Hug">
+                        <source src="assets/audio/hug.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>You Made My Dawn</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2019</dd>
+                                <dt>Thời lượng</dt><dd>2:40</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                몰래 웃고 몰래 울고, 내 모습을 숨기면서
+                                버거운 듯 하루를 보내고
+                                오늘도 겉으로는 말 못 한, 마음속으로만 되새긴
+                                힘들어, 힘들어, 힘들어
+                                힘들 때면 나에게로 안겨도 돼 나도 같아
+                                숨기고 숨겨도 가려지지 않는단 걸 알잖아
+                                우리 서로는 웃을 수 있게
+                                미안하지 마, 걱정하지 마, 무서워하지 마, 이젠 울지 마
+                                나에게는 넌 한없이 너무도 소중한 걸
+                                오늘 하루도 힘들었을 너에게 말해줄래
+                                내가 있다고, 수고했다고, 사랑한다고, 꽉 안아준다고
+                                힘들 때면 나에게로 안겨도 돼 나도 같아
+                                숨기고 숨겨도 가려지지 않는단 걸 알잖아
+                                우리 서로는 웃을 수 있게
+                                미안하지 마, 걱정하지 마, 무서워하지 마, 이젠 울지 마
+                                나에게는 넌 한없이 너무도 소중한 걸
+                                오늘 하루도 힘들었을 너에게 말해줄래
+                                내가 있다고, 수고했다고, 사랑한다고, 꽉 안아준다고
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="cheers-to-youth" data-genre="healing">
+                    <img class="song-image" src="assets/covers/17isRightHere.jpg" alt="17 Is Right Here album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Cheers to youth</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">28</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-17-is-right-here">17 Is Right Here</span>
+                        <span>3:12</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Cheers to youth">
+                        <source src="assets/audio/cheers-to-youth.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>17 Is Right Here</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2024</dd>
+                                <dt>Thời lượng</dt><dd>3:12</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                어쩌다 보니 처음으로 마주하는 오늘이라서
+                                사무치게 아픈 말 한마디에 내가 더 싫어도
+                                신경 쓰지 말자
+                                우리 목소리로, 어디서라도 부르자
+                                청춘찬가
+                                One, two, one, two, three, four
+                                벨 소리가 울릴 때 겁이 나
+                                심장이 먼저 놀라는 요즘
+                                혼자 지내고 싶고, 혼자 있기 싫고
+                                나도 날 모르겠어
+                                도대체 나의 행복은 어디 있나요?
+                                그 누구도 대답해 줄 수 없어
+                                꺼진 폰 화면 속에 비친 내 모습 보며 말할래
+                                오늘 집에 가는 길에 내게 수고했다고
+                                마냥 쉽지 않았지만 나쁘지 않았다고
+                                숨 막히는 세상 속에
+                                작은 것 하나에 잠깐 웃었다고
+                                어쩌다 보니 처음으로 마주하는 오늘이라서
+                                사무치게 아픈 말 한마디에 내가 더 싫어도
+                                신경 쓰지 말자
+                                우리 목소리로, 어디서라도 부르자
+                                청춘찬가
+                                나의
+                                나의
+                                나의
+                                나의
+                                나의
+                                나의
+                                날 감싸준 포근한 이불, 이 사소한 따뜻함에
+                                또 내일을 기다리면서 잠들게
+                                내일 아침에 울리는 시끄러운 알람이
+                                어제보단 조금만이라도 밉지 않기를
+                                숨 막히는 세상 속에
+                                이 모든 게 나라서 참 좋을 거야
+                                어쩌다 보니 처음으로 마주하는 내일이라도
+                                사무치게 아픈 말 한마디에 내가 더 싫어도
+                                신경 쓰지 말자
+                                우리 목소리로, 어디서라도 부르자
+                                청춘찬가
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="yawn" data-genre="healing">
+                    <img class="song-image" src="assets/covers/SeventeenthHeaven.jpg" alt="Seventeenth Heaven album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Yawn</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">29</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-seventeenth-heaven">Seventeenth Heaven</span>
+                        <span>4:19</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Yawn">
+                        <source src="assets/audio/yawn.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Seventeenth Heaven</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2023</dd>
+                                <dt>Thời lượng</dt><dd>4:19</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                지나가는 달 위로
+                                멀어지는 공기가
+                                언제 이렇게 차가워졌나
+
+                                이젠 정말 잊어야 하나 봐
+                                연습한다 해도 안 되겠지
+                                그야 전부였는걸
+
+                                동동 구른 발걸음
+                                나에 대한 낙서만 가득한 마음 종이에
+                                적어둔 부탁이 있어
+
+                                널 미워하지 마
+                                좋은 선택이었단 걸 너도 알잖아
+                                그렇게 아픈 걸 말도 못 하고
+                                혼자 끙끙댔을걸
+
+                                내가 모를 리가 없잖아
+                                넌 나의 숨이니까
+                                미안해하지 마
+                                그저 모자람에 나오는 하품 같은 거야
+
+                                동동 구른 발걸음
+                                나에 대한 낙서만 가득한 마음 종이에
+                                그려온 바람이 있어
+
+                                널 미워하지 마
+                                좋은 선택이었단 걸 너도 알잖아
+                                그렇게 아픈 걸 말도 못 하고
+                                혼자 끙끙댔을걸
+
+                                내가 모를 리가 없잖아
+                                넌 나의 숨이니까
+                                미안해하지 마
+                                그저 모자람에 나오는 하품 같은 거야
+
+                                하품
+                                하품
+
+                                나를 숨 쉬게 하던 건
+                                온통 너로 가득했어
+                                네가 없는 나의 마음 모자람은
+                                구멍 난 아픔 같은 거야
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="pinwheel" data-genre="healing">
+                    <img class="song-image" src="assets/covers/TeenAge.jpg" alt="TEEN, AGE album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Pinwheel</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">30</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-teen-age">TEEN, AGE</span>
+                        <span>3:40</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Pinwheel">
+                        <source src="assets/audio/pinwheel.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>TEEN, AGE</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2017</dd>
+                                <dt>Thời lượng</dt><dd>3:40</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                너를 기다리다 바라봤어
+                                저기 저기 멀리 어느 샌가
+                                찬 바람이 계속 부는 거 같아
+                                아주 작은 바람개비
+                                혼자 서서 그저 멍하니
+                                누군갈 쓸쓸히 애타게
+                                찾는 게 꼭 나 같아
+                                이런저런 일들 숨가쁘게 바쁜
+                                이 뭐 같은 세상 땜에 너와 내가 멀어진 거라 둘러대면
+                                Um 괜히 나는 잘못 없는 것처럼
+                                꾸며내는 것만 같아 그러진 못하고
+                                바람만 맞으며 서있어
+                                먼 훗날 너에게
+                                미안하지 않게
+                                늘 난 기다릴래 그래 그게 더 맘 편해
+                                오는 길을 잃어
+                                오래 걸린대도
+                                돌고 돌아 내게 다시 찾아와주면 돼
+                                먼 훗날이라도
+                                사람들은 다를 겉으로만
+                                바람이 차지않냐 물어봐
+                                그냥 그렇게 묻곤 지나가서
+                                다 잊어버릴 거면서 왜 물어봐
+                                너에게서 부는 바람 같아서
+                                그저 아무 말없이 기다릴 뿐인데
+                                이런저런 일들 숨가쁘게 바쁜
+                                이 뭐 같은 세상 땜에 너와 내가 멀어진 거라 둘러대면
+                                괜히 나는 잘못 없는 것처럼
+                                꾸며내는 것만 같아 그러진 못하고
+                                바람만 맞으며 서있어
+                                먼 훗날 너에게 미안하지 않게
+                                늘 난 기다릴래 그래 그게 더 맘 편해
+                                오는 길을 잃어 오래 걸린대도
+                                돌고 돌아 내게 다시 찾아와주면 돼
+                                먼 훗날이라도
+                                이 시간은 저 편에 숨어버린 것만 같아 널 데리고
+                                Um huh 이대로 널 볼 수 없을까
+                                가끔은 안 좋은 생각도 들어 난
+                                네 모습이 잊혀져만 가
+                                그래도 울지마
+                                슬플 거 같지만
+                                희미하게 남아
+                                있는 너를 위해
+                                오는 길을 잃어
+                                오래 걸린대도
+                                돌고 돌아 내게 다시 찾아와주면 돼
+                                먼 훗날이라도
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="to-you" data-genre="healing">
+                    <img class="song-image" src="assets/covers/Attaca.jpg" alt="Attaca album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>To You</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">31</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-healing">Healing</span>
+                        <span class="tag-album-attaca">Attaca</span>
+                        <span>3:46</span>
+                    </div>
+                    <audio controls preload="none" aria-label="To You">
+                        <source src="assets/audio/to-you.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Attaca</dd>
+                                <dt>Thể loại</dt><dd>Healing</dd>
+                                <dt>Năm phát hành</dt><dd>2021</dd>
+                                <dt>Thời lượng</dt><dd>3:46</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                그대, I always need you
+                                아직도 난 한걸음이 아득해요
+                                거친 바람만이 나를 맴돌죠
+                                So, I always need you
+                                숨이 가쁜 내겐 그대뿐이죠
+                                Oh 마주 보고 있어도 계속 보고 싶죠
+
+                                Hey 아무 말 없어도
+                                날 알아주는 건 오로지 그대뿐
+                                오늘도 그대의 품으로 가고 있어
+                                (Hey Hey Hey Hey)
+                                문을 열면 반겨줄 고마운 그대에게
+
+                                소용돌이치는 하루 속에
+                                사소한 행복을 나에게 줘서
+                                비어 있는 내 두 손에
+                                세상의 모든 미소를 쥐여줘서
+
+                                가파른 길에 숨이 찰 때도
+                                추운 날 길 잃은 때도
+                                따듯한 온기와 함께 손을 내밀어주는
+
+                                그대에게 그대에게
+                                전해주고 싶은 이야기
+                                그대에게 그대에게
+                                말하고 싶어 이렇게 더
+
+                                Oh 소용돌이치는 바람 속에
+                                영원한 사랑이 있다면
+                                그건 당신이겠죠
+
+                                생각처럼 쉬운 게 없네요
+                                매일 생각해요 난 어떻게 해야 할지
+                                도착했다 싶을 때, 다시 시작이네요
+                                앞이 깜깜할 때도
+
+                                Hey 아무 말 없어도
+                                날 알아주는 건 오로지 그대뿐
+                                오늘도 그대의 품으로 가고 있어
+                                (Hey Hey Hey Hey)
+                                문을 열면 반겨줄 고마운 그대에게
+
+                                소용돌이치는 하루 속에
+                                사소한 행복을 나에게 줘서
+                                비어 있는 내 두 손에
+                                세상의 모든 미소를 쥐여줘서
+
+                                가파른 길에 숨이 찰 때도
+                                추운 날 길 잃은 때도
+                                따듯한 온기와 함께 손을 내밀어주는
+
+                                그대에게 그대에게
+                                전해주고 싶은 이야기
+                                그대에게 그대에게
+                                말하고 싶어 이렇게 더
+
+                                Oh 소용돌이치는 바람 속에
+                                영원한 사랑이 있다면
+                                그건 당신이겠죠
+
+                                Woo 휘몰아치는 날들에
+                                겁 없이 뛸 수 있는 건
+                                굳게 지킬 우리의 믿음 때문인 걸
+                                정말 고마워서 눈물이 나는 걸
+                                내가 어떻게 갚을 수 있을까요
+
+                                소용돌이치는 하루 속에
+                                사소한 행복을 나에게 줘서
+                                비어 있는 내 두 손에
+                                세상의 모든 미소를 쥐여줘서
+
+                                가파른 길에 숨이 찰 때도
+                                추운 날 길 잃은 때도
+                                따듯한 온기와 함께 손을 내밀어주는
+
+                                그대에게 그대에게
+                                전해주고 싶은 이야기
+                                그대에게 그대에게
+                                말하고 싶어 이렇게 더
+
+                                Oh 소용돌이치는 바람 속에
+                                영원한 사랑이 있다면
+                                그건 당신이겠죠
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="habit" data-genre="emotional">
+                    <img class="song-image" src="assets/covers/Al1.jpg" alt="Al1 album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Habit</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">32</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-emotional">Emotional</span>
+                        <span class="tag-album-al1">Al1</span>
+                        <span>4:14</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Habit">
+                        <source src="assets/audio/habit.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Al1</dd>
+                                <dt>Thể loại</dt><dd>Emotional</dd>
+                                <dt>Năm phát hành</dt><dd>2017</dd>
+                                <dt>Thời lượng</dt><dd>4:14</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                누군가를 계속 만나
+                                하하 호호 웃어봐도
+                                달라지는 건 없죠
+                                그저 어딘가 있을 널
+                                웃고 있을 널 생각하면
+                                괜히 지는 거 같죠
+                                참 바보 같네요 내가
+                                차라리 네가 좀 더 힘들었으면 해
+                                힘들어서 내 생각도
+                                좀 하고 그랬으면 좋겠어
+                                나도 아무렇지 않고 싶은데
+                                그토록 널 부르던 나의 입술이
+                                바짝 말라가는 걸 느끼며
+                                깨달았어 입버릇처럼
+                                너를 부르며 애타게 찾았었다고
+                                그때처럼 널 감싸 안으며
+                                웃고 싶다고 네게 말하고 싶어
+                                눈을 감고 하나둘 세어보면
+                                어느새 잠이 들어 꿈속에서도 널
+                                나도 모르게 찾고 있죠
+                                잊고 싶단 그 말은 거짓말인가 봐요
+                                아니죠
+                                오히려 버릇이 들었는지
+                                지금도 또 부르는
+                                너의 그 이름만이라도 잊고 싶은가 봐요
+                                차라리 네가 좀 더 힘들었으면 해
+                                힘들어서 내 생각도
+                                좀 하고 그랬으면 좋겠어
+                                나도 아무렇지 않고 싶은데
+                                그토록 널 부르던 나의 입술이
+                                바짝 말라가는 걸 느끼며
+                                깨달았어 입버릇처럼
+                                너를 부르며 애타게 찾았었다고
+                                그때처럼 널 감싸 안으며
+                                웃고 싶다고 네게 말하고 싶어
+                                말하고 싶어 널 보고 싶어
+                                네가 없는 지금에서야
+                                버릇이 돼버린
+                                널 부르는 습관들을
+                                지우지 못하고서 살아가
+                                너 때문에
+                                그토록 널 부르던 나의 입술이
+                                바짝 말라가는 걸 느끼며
+                                깨달았어 입버릇처럼
+                                너를 부르며 애타게 찾았었다고
+                                그때처럼 널 감싸 안으며
+                                웃고 싶다고 네게 말하고 싶어
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="if-you-leave-me" data-genre="emotional">
+                    <img class="song-image" src="assets/covers/Sector17.jpg" alt="Sector 17 album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>If you leave me</h3>
+                            <p class="artist">SEVENTEEN</p>
+                        </div>
+                        <span class="song-number">33</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-emotional">Emotional</span>
+                        <span class="tag-album-sector-17">Sector 17</span>
+                        <span>3:33</span>
+                    </div>
+                    <audio controls preload="none" aria-label="If you leave me">
+                        <source src="assets/audio/if-you-leave-me.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEVENTEEN</dd>
+                                <dt>Album</dt><dd>Sector 17</dd>
+                                <dt>Thể loại</dt><dd>Emotional</dd>
+                                <dt>Năm phát hành</dt><dd>2022</dd>
+                                <dt>Thời lượng</dt><dd>3:33</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                먼 훗날에 만약 네가 떠난다면
+                                난 아마 살지 못할 거야
+                                먼 훗날에 아냐, 그냥 생각 안 할래
+                                잠시 떨어져 있었던 시간도
+                                내 마음을 소란스럽게 만드는데
+                                일어나지 않을 일인 걸 알지만
+                                상상만으로도 눈물이 나
+                                If you leave me, baby, oh, no
+                                If you leave me, baby
+                                내 눈물이 비가 되어서 내려
+                                사계절을 멈추지 않고 잠길 거야
+                                If you leave me (내가 뭘 할 수 있을까요?)
+                                내 모든 날에 (살아 숨 쉬는 이유는 너인데)
+                                고장 났던 (마음이) 시간들이 (내 세상이)
+                                다시 움직이게
+                                숨이 턱 끝에 차도록 너에게 (넌 내게 유일해서)
+                                달려 어두운 그림자가 내린 밤에 (다른 것과 바꿀 수가 없잖아)
+                                내가 네 곁을 지킬게 영원한 시간으로
+                                넌 내게 (유일해) 내 맘을 (아는) 안아줘 (나를)
+                                더 너 없는 내일은 싫어 (I need you, I love you, only you, baby)
+                                너라는 세상에 나라서 무얼 줘도 아깝지가
+                                않아 우리 이대로 영원하기를
+                                If you leave me, baby, oh, no
+                                If you leave me, baby
+                                내 눈물이 비가 되어서 내려
+                                사계절을 멈추지 않고 잠길 거야
+                                If you leave me (내가 뭘 할 수 있을까요?)
+                                내 모든 날에 (살아 숨 쉬는 이유는 너인데)
+                                고장 났던 (마음이) 시간들이 (내 세상이)
+                                다시 움직이게
+                                숨이 턱 끝에 차도록 너에게 (넌 내게 유일해서)
+                                달려 어두운 그림자가 내린 밤에 (다른 것과 바꿀 수가 없잖아)
+                                내가 네 곁을 지킬게 영원한 시간으로
+                                너의 손을 꼭 잡고 있고 싶어 그냥 내 곁에 있어 줘
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="destiny" data-genre="emotional">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Destiny</h3>
+                            <p class="artist">WOOZI</p>
+                        </div>
+                        <span class="song-number">34</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-emotional">Emotional</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>4:22</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Destiny">
+                        <source src="assets/audio/destiny.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>WOOZI</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Emotional</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>4:22</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                처음 세상을 만난 그날은
+                                코끝이 차가운 날이었죠
+                                처음 들어보는 내 이름과
+                                처음 보는 두 사람 미소에
+                                사랑이란 걸 배웠어요
+
+                                목소리가 변하는 나이쯤에
+                                꿈이란 게 생겼어요
+                                혼자라고 여기던 나인데 어느 날에 주윌 둘러보니
+                                함께라는 걸 알게 됐나 봐요
+
+                                운명을 믿지 않았죠
+                                희망 고문이 될 것 같아서 아플 것 같아서
+                                웃어넘기는 하루하루가 아직도 난 아픈가 봐
+
+                                많은 슬픔과 아픔도 운명이겠죠
+                                금방 지나갈 소나기도
+                                알 수 없는 어떤 미래에도
+                                운명이라 믿고 싶어요
+                                하나씩 적어둔 이 멜로디
+                                그렇게 만들어진 편지가
+                                비에 젖은 날에도 한 글자도 지워지지 않았어
+                                이건 운명이기 때문이야
+
+                                사랑이라 믿었던 것들이
+                                상처가 되면 어쩌죠
+                                그때 나는 아무렇지
+                                않게 아무 일도 없다는 듯이
+                                지금처럼 살 수 있을까요?
+
+                                운명을 믿지 않았죠
+                                희망 고문이 될 것 같아서 아플 것 같아서
+                                웃어넘기는 하루하루가 아직도 난 아픈가 봐
+
+                                많은 슬픔과 아픔도 운명이겠죠
+                                금방 지나갈 소나기도
+                                알 수 없는 어떤 미래에도
+                                운명이라 믿고 싶어요
+                                하나씩 적어둔 이 멜로디
+                                그렇게 만들어진 편지가
+                                비에 젖은 날에도 한 글자도 지워지지 않았어
+                                이건 운명이기 때문이야
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="blue" data-genre="emotional">
+                    <img class="song-image" src="assets/covers/Senerade.jpg" alt="Senerade album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Blue</h3>
+                            <p class="artist">DXS</p>
+                        </div>
+                        <span class="song-number">35</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-emotional">Emotional</span>
+                        <span class="tag-album-serenade">Serenade</span>
+                        <span>3:29</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Blue">
+                        <source src="assets/audio/blue.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>DXS</dd>
+                                <dt>Album</dt><dd>Serenade</dd>
+                                <dt>Thể loại</dt><dd>Emotional</dd>
+                                <dt>Năm phát hành</dt><dd>2026</dd>
+                                <dt>Thời lượng</dt><dd>3:29</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                하얗게 메마른 너의 그 표정에
+                                한없이 멀어진 하루를 물을 때
+                                Oh 대답도 없이 이어진 침묵이
+                                마주한 우릴 기어이 삼킨 뒤에
+                                너의 곁에서 깊이 잠기고 있어
+
+                                (Ooh ooh) 그토록 찬란한 모습들이
+                                (Ooh ooh) 모두 다 어디로 바랜 건지
+                                차오르는 감정에 넌
+                                휩쓸려 버린 듯해
+                                여전히 난 여기에
+
+                                Still I love you
+                                Without you
+                                네 곁에서 멀리
+                                나 홀로 깊이 fall in blue
+
+                                애써 너를 향해 뻗어 본 손끝이
+                                흩어진 물결에 너의 그 모습이 I’m blue
+                                Fallin’ in blue
+                                난 그렇게 한없이 fallin’ in your blue
+
+                                새빨간 거짓말들로 괜찮다 웃어 보여도
+                                이미 다 투명해진 내 맘 따위
+                                네 눈엔 흔적조차도 없겠지
+                                Baby 내일이 난
+                                그려지지 않아 더 이상
+                                우린 어디쯤에 멎을까
+
+                                Still I love you
+                                Without you
+                                네 곁에서 멀리
+                                나 홀로 깊이 fall in blue
+
+                                애써 너를 향해 뻗어 본 손끝이
+                                흩어진 물결에 너의 그 모습이 I’m blue
+                                Fallin’ in blue
+                                [도겸/승관] 난 그렇게 한없이 fallin’ in your blue
+
+                                홀로 눈을 맞추고
+                                사랑을 더 애써도
+                                You didn’t come back to me
+                                오직 메아리만
+
+                                Love you (Love you)
+                                Without you (Without you)
+                                [도겸/승관] 네 곁에서 멀리
+                                나 홀로 깊이 fall in blue
+
+                                [도겸/승관] 이젠 돌이킬 수 없는 그 마음이
+                                [도겸/승관] 더는 외면할 수 없는 이 순간이
+                                [도겸/승관] I’m blue
+                                Fallin’ in blue
+                                [도겸/승관] 난 그렇게 한없이 fallin’ in your blue
+                            </div>
+                        </div>
+                    </details>
+                </article>
+                <article class="song" id="raindrops" data-genre="emotional">
+                    <img class="song-image" src="assets/covers/HappyBurstday.jpg" alt="Happy Burstday album cover" loading="lazy">
+                    <div class="song-header">
+                        <div>
+                            <h3>Raindrops</h3>
+                            <p class="artist">SEUNGKWAN</p>
+                        </div>
+                        <span class="song-number">36</span>
+                    </div>
+                    <div class="song-meta">
+                        <span class="tag-filter-emotional">Emotional</span>
+                        <span class="tag-album-happy-burstday">Happy Burstday</span>
+                        <span>3:45</span>
+                    </div>
+                    <audio controls preload="none" aria-label="Raindrops">
+                        <source src="assets/audio/raindrops.mp3" type="audio/mp3">
+                    </audio>
+                    <details>
+                        <summary>Thông tin bài hát &amp; Lời bài hát</summary>
+                        <div class="details-body">
+                            <dl class="data-list">
+                                <dt>Ca sĩ</dt><dd>SEUNGKWAN</dd>
+                                <dt>Album</dt><dd>Happy Burstday</dd>
+                                <dt>Thể loại</dt><dd>Emotional</dd>
+                                <dt>Năm phát hành</dt><dd>2025</dd>
+                                <dt>Thời lượng</dt><dd>3:45</dd>
+                            </dl>
+                            <div class="lyrics">
+                                <h4>Lời bài hát</h4>
+                                조금씩 조금씩 고이는 빗물이
+                                우리 함께했던 날이에요
+                                거리에 거리에 모든 발걸음이
+                                사실 너에게로 향하네요
+                                멀리에 있어도 나 언제까지나
+                                우리 함께 있다 믿을게요
+                                어떤 날의 기억과 어떤 날의 우리가
+                                또 쏟아지네요, 또 쏟아지네요
+                                조금만 더 너에게 다가갈 수 있을까
+                                바라만 보네요 내 기억 속에서
+                                조금씩 조금씩 변하는 계절이
+                                우리 멀어졌던 날이에요
+                                멀리에 있어도 나 언제까지나
+                                우리 함께 있다 믿을게요
+                                어떤 날의 기억과 어떤 날의 우리가
+                                또 쏟아지네요, 또 쏟아지네요
+                                조금만 더 너에게 다가갈 수 있을까
+                                바라만 보네요 내 기억 속에서
+                                비틀거리다가 또 무너지다가
+                                견뎌낸 하루의 끝엔
+                                바라만 보네요 내 기억 속에서
+                                비친 내 모습과 달라진 우리가
+                                조금 아프네요 그래도 괜찮아요
+                                그래도 괜찮아요
+                            </div>
+                        </div>
+                    </details>
+                </article>
+            </div>
+        </section>
+        <section id="add-song" class="add-section" aria-labelledby="add-title">
+            <div class="form-panel">
+                <h2 id="add-title">Thêm bài hát</h2>
+                <p class="subtext">Điền thông tin bài hát bạn muốn đưa vào thư viện</p>
+                <form action="form-result.html" method="get">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="songname">Tên bài hát<span class="required">*</span></label>
+                            <input type="text" id="songname" name="songname" placeholder="Nhập tên bài hát" minlength="2" maxlength="90" required>
+                        </div>
+                        <div class="field">
+                            <label for="singer">Ca sĩ<span class="required">*</span></label>
+                            <input type="text" id="singer" name="singer" placeholder="Nhập tên ca sĩ" minlength="2" maxlength="90" required>
+                        </div>
+                        <div class="field">
+                            <label for="unit">Đội hình <span class="required">*</span></label>
+                            <select id="unit" name="unit" required>
+                                <option value="" selected disabled>Chọn đội hình</option>
+                                <option value="group">Full Group</option>
+                                <option value="unit">Sub-Unit</option>
+                                <option value="solo">Solo Member</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="album-name">Album<span class="required">*</span></label>
+                            <input type="text" id="album-name" name="album-name" placeholder="Nhập tên album" minlength="2" maxlength="90" required>
+                        </div>
+                        <div class="field">
+                            <label for="genre">Thể loại <span class="required">*</span></label>
+                            <select id="genre" name="genre" required>
+                                <option value="" selected disabled>Chọn thể loại</option>
+                                <option>Energy</option>
+                                <option>Upbeat</option>
+                                <option>Healing</option>
+                                <option>Emotional</option>
+                                <option>Khác</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="release">Ngày phát hành</label>
+                            <input type="date" id="release" name="release">
+                        </div>
+                        <div class="field">
+                            <label for="audiofile">Tệp nhạc</label>
+                            <input type="file" id="audiofile" accept="audio/*" aria-describedby="file-note">
+                            <span class="notice" id="file-note">Chọn tệp chỉ để minh họa giao diện.</span>
+                        </div>
+
+                        <div class="field full">
+                            <label for="lyrics">Lời bài hát / ghi chú</label>
+                            <textarea id="lyrics" name="lyrics" placeholder="Nhập lời bài hát hoặc ghi chú tại đây..."></textarea>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Gửi</button>
+                    <p class="notice">Thông tin sau khi gửi chỉ hiển thị trang xác nhận, không được lưu vào thư viện.</p>
+                </form>
+            </div>
+            <aside class="info-panel">
+                <span class="chip">Carat's Guide</span>
+                <h2 style="margin-top:15px">Âm nhạc theo cảm xúc</h2>
+                <p class="subtext">Mỗi giai điệu từ SEVENTEEN đều mang một câu chuyện riêng.</p>
+                <ul>
+                    <li><strong>Energy:</strong> Sôi động, bùng nổ năng lượng để bứt phá.</li>
+                    <li><strong>Upbeat:</strong> Tươi vui, yêu đời và đầy tích cực.</li>
+                    <li><strong>Healing:</strong> Nhẹ nhàng, chữa lành và vỗ về tâm hồn.</li>
+                    <li><strong>Emotional:</strong> Sâu lắng, da diết và đầy thổn thức.</li>
+                </ul>
+                <p class="notice">Bạn có thể nghe 36 bài hát minh họa đi kèm ngay cả khi không có kết nối Internet.</p>
+            </aside>
+        </section>
+        <footer class="footer">
+            <span>&copy;2026 CaratStream</span>
+            <span>Các bài hát chỉ dùng cho mục đích học tập. Không sử dụng cho mục đích thương mại</span>
+        </footer>
+    </main>
+</div>
+</body>
+</html>
